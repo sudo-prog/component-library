@@ -1,0 +1,8 @@
+{
+  "folders": [
+    { "path": "/home/thinkpad/Data/20_Projects/20.08_FAMLY_OFFICE/06_FAMLY-Office" },
+    { "path": "/home/thinkpad/Data/20_Projects/20.05_LOOKING_GLASS/looking-glass" },
+    { "path": "/home/thinkpad/Data/20_Projects/20.07_WWW_STUDIO" }
+  ],
+  "settings": { "terminal.integrated.env.linux": { "HOME": "/home/thinkpad" } }
+}

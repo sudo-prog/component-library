@@ -1,0 +1,6 @@
+
+# Trash/backup files (do not push)
+_TRASH*.tar.gz
+_TRASH_*/
+BACKUP_*/
+templates/
