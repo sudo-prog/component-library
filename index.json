@@ -1,4 +1,2918 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "gallery-aeropost",
+      "title": "Ligne Australe",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/aeropost/index.html",
+        "main.css": "templates/gallery/aeropost/css/main.css",
+        "CutiveMono.css": "templates/gallery/aeropost/fonts/CutiveMono.css",
+        "EBGaramond.css": "templates/gallery/aeropost/fonts/EBGaramond.css",
+        "JosefinSans.css": "templates/gallery/aeropost/fonts/JosefinSans.css",
+        "Limelight.css": "templates/gallery/aeropost/fonts/Limelight.css",
+        "globe.js": "templates/gallery/aeropost/js/globe.js",
+        "land50m.js": "templates/gallery/aeropost/js/land50m.js",
+        "main.js": "templates/gallery/aeropost/js/main.js",
+        "d3.min.js": "templates/gallery/aeropost/vendor/d3.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/aeropost.jpg",
+      "notes": "Ligne Australe",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/aeropost/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-afterhours",
+      "title": "After Hours",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/afterhours/index.html",
+        "main.css": "templates/gallery/afterhours/css/main.css",
+        "Cormorant.css": "templates/gallery/afterhours/fonts/Cormorant.css",
+        "Limelight.css": "templates/gallery/afterhours/fonts/Limelight.css",
+        "PoiretOne.css": "templates/gallery/afterhours/fonts/PoiretOne.css",
+        "audio.js": "templates/gallery/afterhours/js/audio.js",
+        "main.js": "templates/gallery/afterhours/js/main.js",
+        "room.js": "templates/gallery/afterhours/js/room.js",
+        "turntable.js": "templates/gallery/afterhours/js/turntable.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/afterhours.jpg",
+      "notes": "After Hours",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/afterhours/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-apiary",
+      "title": "Tenth Floor Apiary",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/apiary/index.html",
+        "main.css": "templates/gallery/apiary/css/main.css",
+        "Archivo.css": "templates/gallery/apiary/fonts/Archivo.css",
+        "Fredoka.css": "templates/gallery/apiary/fonts/Fredoka.css",
+        "bees.js": "templates/gallery/apiary/js/bees.js",
+        "comb.js": "templates/gallery/apiary/js/comb.js",
+        "drip.js": "templates/gallery/apiary/js/drip.js",
+        "main.js": "templates/gallery/apiary/js/main.js",
+        "waggle.js": "templates/gallery/apiary/js/waggle.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/apiary.jpg",
+      "notes": "Tenth Floor Apiary",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/apiary/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-arcanum",
+      "title": "Arcanum",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/arcanum/index.html",
+        "arcanum.css": "templates/gallery/arcanum/css/arcanum.css",
+        "CormorantSC.css": "templates/gallery/arcanum/fonts/CormorantSC.css",
+        "CormorantUnicase.css": "templates/gallery/arcanum/fonts/CormorantUnicase.css",
+        "EBGaramond.css": "templates/gallery/arcanum/fonts/EBGaramond.css",
+        "arcanum.js": "templates/gallery/arcanum/js/arcanum.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/arcanum.jpg",
+      "notes": "Arcanum",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/arcanum/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-attractor",
+      "title": "Attractor",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/attractor/index.html",
+        "main.css": "templates/gallery/attractor/css/main.css",
+        "Archivo.css": "templates/gallery/attractor/fonts/Archivo.css",
+        "Newsreader.css": "templates/gallery/attractor/fonts/Newsreader.css",
+        "main.js": "templates/gallery/attractor/js/main.js",
+        "pieces.js": "templates/gallery/attractor/js/pieces.js",
+        "prng.js": "templates/gallery/attractor/js/prng.js",
+        "d3-delaunay.min.js": "templates/gallery/attractor/vendor/d3-delaunay.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/attractor.jpg",
+      "notes": "Attractor",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/attractor/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-benthica",
+      "title": "Benthica",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/benthica/index.html",
+        "main.css": "templates/gallery/benthica/css/main.css",
+        "Archivo.css": "templates/gallery/benthica/fonts/Archivo.css",
+        "IBMPlexMono.css": "templates/gallery/benthica/fonts/IBMPlexMono.css",
+        "creatures.js": "templates/gallery/benthica/js/creatures.js",
+        "main.js": "templates/gallery/benthica/js/main.js",
+        "sea.js": "templates/gallery/benthica/js/sea.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/benthica.jpg",
+      "notes": "Benthica",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/benthica/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-betonbrut",
+      "title": "Béton Brut",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/betonbrut/index.html",
+        "main.css": "templates/gallery/betonbrut/css/main.css",
+        "Archivo.css": "templates/gallery/betonbrut/fonts/Archivo.css",
+        "IBMPlexMono.css": "templates/gallery/betonbrut/fonts/IBMPlexMono.css",
+        "main.js": "templates/gallery/betonbrut/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/betonbrut.jpg",
+      "notes": "Béton Brut",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/betonbrut/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-caldera",
+      "title": "Caldera 2027",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/caldera/index.html",
+        "main.css": "templates/gallery/caldera/css/main.css",
+        "Archivo.css": "templates/gallery/caldera/fonts/Archivo.css",
+        "ArchivoNarrow.css": "templates/gallery/caldera/fonts/ArchivoNarrow.css",
+        "Bevan.css": "templates/gallery/caldera/fonts/Bevan.css",
+        "main.js": "templates/gallery/caldera/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/caldera.jpg",
+      "notes": "Caldera 2027",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/caldera/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-chashitsu",
+      "title": "Seifū-an",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/chashitsu/index.html",
+        "main.css": "templates/gallery/chashitsu/css/main.css",
+        "CormorantGaramond.css": "templates/gallery/chashitsu/fonts/CormorantGaramond.css",
+        "EBGaramond.css": "templates/gallery/chashitsu/fonts/EBGaramond.css",
+        "NotoSerifJP.css": "templates/gallery/chashitsu/fonts/NotoSerifJP.css",
+        "main.js": "templates/gallery/chashitsu/js/main.js",
+        "sumi.js": "templates/gallery/chashitsu/js/sumi.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/chashitsu.jpg",
+      "notes": "Seifū-an",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/chashitsu/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-cinnabar",
+      "title": "Cinnabar & Smalt",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/cinnabar/index.html",
+        "main.css": "templates/gallery/cinnabar/css/main.css",
+        "BodoniModa.css": "templates/gallery/cinnabar/fonts/BodoniModa.css",
+        "FragmentMono.css": "templates/gallery/cinnabar/fonts/FragmentMono.css",
+        "Spectral.css": "templates/gallery/cinnabar/fonts/Spectral.css",
+        "main.js": "templates/gallery/cinnabar/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/cinnabar.jpg",
+      "notes": "Cinnabar & Smalt",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/cinnabar/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-coldcase",
+      "title": "Coldcase",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/coldcase/index.html",
+        "main.css": "templates/gallery/coldcase/css/main.css",
+        "Caveat.css": "templates/gallery/coldcase/fonts/Caveat.css",
+        "CourierPrime.css": "templates/gallery/coldcase/fonts/CourierPrime.css",
+        "SpecialElite.css": "templates/gallery/coldcase/fonts/SpecialElite.css",
+        "StardosStencil.css": "templates/gallery/coldcase/fonts/StardosStencil.css",
+        "board.js": "templates/gallery/coldcase/js/board.js",
+        "docs.js": "templates/gallery/coldcase/js/docs.js",
+        "main.js": "templates/gallery/coldcase/js/main.js",
+        "textures.js": "templates/gallery/coldcase/js/textures.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/coldcase.jpg",
+      "notes": "Coldcase",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/coldcase/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-ephemeris",
+      "title": "Ephemeris",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/ephemeris/index.html",
+        "main.css": "templates/gallery/ephemeris/css/main.css",
+        "Cormorant.css": "templates/gallery/ephemeris/fonts/Cormorant.css",
+        "CormorantSC.css": "templates/gallery/ephemeris/fonts/CormorantSC.css",
+        "EBGaramond.css": "templates/gallery/ephemeris/fonts/EBGaramond.css",
+        "almanac.js": "templates/gallery/ephemeris/js/almanac.js",
+        "atlas.js": "templates/gallery/ephemeris/js/atlas.js",
+        "main.js": "templates/gallery/ephemeris/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/ephemeris.jpg",
+      "notes": "Ephemeris",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/ephemeris/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-escapement",
+      "title": "Escapement",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/escapement/index.html",
+        "main.css": "templates/gallery/escapement/css/main.css",
+        "Cinzel.css": "templates/gallery/escapement/fonts/Cinzel.css",
+        "EBGaramond.css": "templates/gallery/escapement/fonts/EBGaramond.css",
+        "IBMPlexMono.css": "templates/gallery/escapement/fonts/IBMPlexMono.css",
+        "caliber.js": "templates/gallery/escapement/js/caliber.js",
+        "page.js": "templates/gallery/escapement/js/page.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/escapement.jpg",
+      "notes": "Escapement",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/escapement/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-facet",
+      "title": "Facet",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/facet/index.html",
+        "main.css": "templates/gallery/facet/css/main.css",
+        "Archivo.css": "templates/gallery/facet/fonts/Archivo.css",
+        "BodoniModa.css": "templates/gallery/facet/fonts/BodoniModa.css",
+        "SplineSansMono.css": "templates/gallery/facet/fonts/SplineSansMono.css",
+        "cuts.js": "templates/gallery/facet/js/cuts.js",
+        "gem.js": "templates/gallery/facet/js/gem.js",
+        "main.js": "templates/gallery/facet/js/main.js",
+        "three.core.min.js": "templates/gallery/facet/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/facet/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/facet.jpg",
+      "notes": "Facet",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/facet/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-forge",
+      "title": "Blackwater Forge",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/forge/index.html",
+        "main.css": "templates/gallery/forge/css/main.css",
+        "AlfaSlabOne.css": "templates/gallery/forge/fonts/AlfaSlabOne.css",
+        "Archivo.css": "templates/gallery/forge/fonts/Archivo.css",
+        "IBMPlexMono.css": "templates/gallery/forge/fonts/IBMPlexMono.css",
+        "drawings.js": "templates/gallery/forge/js/drawings.js",
+        "forge.js": "templates/gallery/forge/js/forge.js",
+        "main.js": "templates/gallery/forge/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/forge.jpg",
+      "notes": "Blackwater Forge",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/forge/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-fresnel",
+      "title": "Station Fresnel",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/fresnel/index.html",
+        "main.css": "templates/gallery/fresnel/css/main.css",
+        "Bevan.css": "templates/gallery/fresnel/fonts/Bevan.css",
+        "CutiveMono.css": "templates/gallery/fresnel/fonts/CutiveMono.css",
+        "Newsreader.css": "templates/gallery/fresnel/fonts/Newsreader.css",
+        "main.js": "templates/gallery/fresnel/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/fresnel.jpg",
+      "notes": "Station Fresnel",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/fresnel/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-glasshouse",
+      "title": "The Wintergarden",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/glasshouse/index.html",
+        "style.css": "templates/gallery/glasshouse/css/style.css",
+        "Fraunces.css": "templates/gallery/glasshouse/fonts/Fraunces.css",
+        "Karla.css": "templates/gallery/glasshouse/fonts/Karla.css",
+        "SplineSansMono.css": "templates/gallery/glasshouse/fonts/SplineSansMono.css",
+        "botany.js": "templates/gallery/glasshouse/js/botany.js",
+        "condensation.js": "templates/gallery/glasshouse/js/condensation.js",
+        "glasshouse.js": "templates/gallery/glasshouse/js/glasshouse.js",
+        "main.js": "templates/gallery/glasshouse/js/main.js",
+        "plants.js": "templates/gallery/glasshouse/js/plants.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/glasshouse.jpg",
+      "notes": "The Wintergarden",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/glasshouse/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-glyphaus",
+      "title": "Glyphaus",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/glyphaus/index.html",
+        "main.css": "templates/gallery/glyphaus/css/main.css",
+        "InstrumentSans.css": "templates/gallery/glyphaus/fonts/InstrumentSans.css",
+        "display.css": "templates/gallery/glyphaus/fonts/display.css",
+        "main.js": "templates/gallery/glyphaus/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/glyphaus.jpg",
+      "notes": "Glyphaus",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/glyphaus/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-grafik",
+      "title": "Grafik",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/grafik/index.html",
+        "main.css": "templates/gallery/grafik/css/main.css",
+        "InstrumentSans.css": "templates/gallery/grafik/fonts/InstrumentSans.css",
+        "main.js": "templates/gallery/grafik/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/grafik.jpg",
+      "notes": "Grafik",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/grafik/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-halide",
+      "title": "Halide Process Lab",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/halide/index.html",
+        "style.css": "templates/gallery/halide/css/style.css",
+        "IBMPlexMono.css": "templates/gallery/halide/fonts/IBMPlexMono.css",
+        "LeagueGothic.css": "templates/gallery/halide/fonts/LeagueGothic.css",
+        "PermanentMarker.css": "templates/gallery/halide/fonts/PermanentMarker.css",
+        "SplineSans.css": "templates/gallery/halide/fonts/SplineSans.css",
+        "darkroom.js": "templates/gallery/halide/js/darkroom.js",
+        "main.js": "templates/gallery/halide/js/main.js",
+        "scene.js": "templates/gallery/halide/js/scene.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/halide.jpg",
+      "notes": "Halide Process Lab",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/halide/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-hanabi",
+      "title": "Hanabi",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/hanabi/index.html",
+        "style.css": "templates/gallery/hanabi/css/style.css",
+        "CormorantSC.css": "templates/gallery/hanabi/fonts/CormorantSC.css",
+        "ShipporiMincho.css": "templates/gallery/hanabi/fonts/ShipporiMincho.css",
+        "audio.js": "templates/gallery/hanabi/js/audio.js",
+        "main.js": "templates/gallery/hanabi/js/main.js",
+        "pyro.js": "templates/gallery/hanabi/js/pyro.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/hanabi.jpg",
+      "notes": "Hanabi",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/hanabi/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-helioscope",
+      "title": "Helioscope",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/helioscope/index.html",
+        "main.css": "templates/gallery/helioscope/css/main.css",
+        "Archivo.css": "templates/gallery/helioscope/fonts/Archivo.css",
+        "MartianMono.css": "templates/gallery/helioscope/fonts/MartianMono.css",
+        "data.js": "templates/gallery/helioscope/js/data.js",
+        "main.js": "templates/gallery/helioscope/js/main.js",
+        "sun.js": "templates/gallery/helioscope/js/sun.js",
+        "three.core.min.js": "templates/gallery/helioscope/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/helioscope/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/helioscope.jpg",
+      "notes": "Helioscope",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/helioscope/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-hyperchrome",
+      "title": "Hyperchrome",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/hyperchrome/index.html",
+        "main.css": "templates/gallery/hyperchrome/css/main.css",
+        "Michroma.css": "templates/gallery/hyperchrome/fonts/Michroma.css",
+        "SpaceGrotesk.css": "templates/gallery/hyperchrome/fonts/SpaceGrotesk.css",
+        "TitanOne.css": "templates/gallery/hyperchrome/fonts/TitanOne.css",
+        "main.js": "templates/gallery/hyperchrome/js/main.js",
+        "MarchingCubes.js": "templates/gallery/hyperchrome/vendor/addons/objects/MarchingCubes.js",
+        "three.core.min.js": "templates/gallery/hyperchrome/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/hyperchrome/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/hyperchrome.jpg",
+      "notes": "Hyperchrome",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/hyperchrome/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-isohel",
+      "title": "Isohel",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/isohel/index.html",
+        "main.css": "templates/gallery/isohel/css/main.css",
+        "Alegreya.css": "templates/gallery/isohel/fonts/Alegreya.css",
+        "AlegreyaSC.css": "templates/gallery/isohel/fonts/AlegreyaSC.css",
+        "CourierPrime.css": "templates/gallery/isohel/fonts/CourierPrime.css",
+        "carto.js": "templates/gallery/isohel/js/carto.js",
+        "hero.js": "templates/gallery/isohel/js/hero.js",
+        "languages.js": "templates/gallery/isohel/js/languages.js",
+        "main.js": "templates/gallery/isohel/js/main.js",
+        "noise.js": "templates/gallery/isohel/js/noise.js",
+        "products.js": "templates/gallery/isohel/js/products.js",
+        "terrain.js": "templates/gallery/isohel/js/terrain.js",
+        "d3.min.js": "templates/gallery/isohel/vendor/d3.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/isohel.jpg",
+      "notes": "Isohel",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/isohel/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-jacquard",
+      "title": "Jacquard & Daughters",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/jacquard/index.html",
+        "style.css": "templates/gallery/jacquard/css/style.css",
+        "Besley.css": "templates/gallery/jacquard/fonts/Besley.css",
+        "IBMPlexMono.css": "templates/gallery/jacquard/fonts/IBMPlexMono.css",
+        "loom.js": "templates/gallery/jacquard/js/loom.js",
+        "main.js": "templates/gallery/jacquard/js/main.js",
+        "weave.js": "templates/gallery/jacquard/js/weave.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/jacquard.jpg",
+      "notes": "Jacquard & Daughters",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/jacquard/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-kessler",
+      "title": "Kessler Watch",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/kessler/index.html",
+        "main.css": "templates/gallery/kessler/css/main.css",
+        "Archivo.css": "templates/gallery/kessler/fonts/Archivo.css",
+        "B612.css": "templates/gallery/kessler/fonts/B612.css",
+        "B612Mono.css": "templates/gallery/kessler/fonts/B612Mono.css",
+        "census.js": "templates/gallery/kessler/js/census.js",
+        "data.js": "templates/gallery/kessler/js/data.js",
+        "hud.js": "templates/gallery/kessler/js/hud.js",
+        "main.js": "templates/gallery/kessler/js/main.js",
+        "scene.js": "templates/gallery/kessler/js/scene.js",
+        "d3.min.js": "templates/gallery/kessler/vendor/d3.min.js",
+        "three.core.min.js": "templates/gallery/kessler/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/kessler/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/kessler.jpg",
+      "notes": "Kessler Watch",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/kessler/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-kiln",
+      "title": "Kiln",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/kiln/index.html",
+        "main.css": "templates/gallery/kiln/css/main.css",
+        "HankenGrotesk.css": "templates/gallery/kiln/fonts/HankenGrotesk.css",
+        "SortsMillGoudy.css": "templates/gallery/kiln/fonts/SortsMillGoudy.css",
+        "SplineSansMono.css": "templates/gallery/kiln/fonts/SplineSansMono.css",
+        "main.js": "templates/gallery/kiln/js/main.js",
+        "three.core.min.js": "templates/gallery/kiln/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/kiln/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/kiln.jpg",
+      "notes": "Kiln",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/kiln/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-kinetik",
+      "title": "Kinetik",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/kinetik/index.html",
+        "main.css": "templates/gallery/kinetik/css/main.css",
+        "Archivo.css": "templates/gallery/kinetik/fonts/Archivo.css",
+        "IBMPlexMono.css": "templates/gallery/kinetik/fonts/IBMPlexMono.css",
+        "JosefinSans.css": "templates/gallery/kinetik/fonts/JosefinSans.css",
+        "balance.js": "templates/gallery/kinetik/js/balance.js",
+        "engine.js": "templates/gallery/kinetik/js/engine.js",
+        "main.js": "templates/gallery/kinetik/js/main.js",
+        "scenes.js": "templates/gallery/kinetik/js/scenes.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/kinetik.jpg",
+      "notes": "Kinetik",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/kinetik/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-legerdemain",
+      "title": "Legerdemain",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/legerdemain/index.html",
+        "main.css": "templates/gallery/legerdemain/css/main.css",
+        "BodoniModa.css": "templates/gallery/legerdemain/fonts/BodoniModa.css",
+        "EBGaramond.css": "templates/gallery/legerdemain/fonts/EBGaramond.css",
+        "Jost.css": "templates/gallery/legerdemain/fonts/Jost.css",
+        "cards.js": "templates/gallery/legerdemain/js/cards.js",
+        "deck.js": "templates/gallery/legerdemain/js/deck.js",
+        "main.js": "templates/gallery/legerdemain/js/main.js",
+        "oracle.js": "templates/gallery/legerdemain/js/oracle.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/legerdemain.jpg",
+      "notes": "Legerdemain",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/legerdemain/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-lido",
+      "title": "Lido Solare",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/lido/index.html",
+        "main.css": "templates/gallery/lido/css/main.css",
+        "AlegreyaSans.css": "templates/gallery/lido/fonts/AlegreyaSans.css",
+        "ArchivoNarrow.css": "templates/gallery/lido/fonts/ArchivoNarrow.css",
+        "JosefinSans.css": "templates/gallery/lido/fonts/JosefinSans.css",
+        "dive.js": "templates/gallery/lido/js/dive.js",
+        "main.js": "templates/gallery/lido/js/main.js",
+        "water.js": "templates/gallery/lido/js/water.js",
+        "ScrollTrigger.min.js": "templates/gallery/lido/vendor/ScrollTrigger.min.js",
+        "gsap.min.js": "templates/gallery/lido/vendor/gsap.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/lido.jpg",
+      "notes": "Lido Solare",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/lido/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-luthier",
+      "title": "Officina Serafin",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/luthier/index.html",
+        "style.css": "templates/gallery/luthier/css/style.css",
+        "Cardo.css": "templates/gallery/luthier/fonts/Cardo.css",
+        "Cinzel.css": "templates/gallery/luthier/fonts/Cinzel.css",
+        "CutiveMono.css": "templates/gallery/luthier/fonts/CutiveMono.css",
+        "audio.js": "templates/gallery/luthier/js/audio.js",
+        "harmonics.js": "templates/gallery/luthier/js/harmonics.js",
+        "main.js": "templates/gallery/luthier/js/main.js",
+        "physics.js": "templates/gallery/luthier/js/physics.js",
+        "strings.js": "templates/gallery/luthier/js/strings.js",
+        "wood.js": "templates/gallery/luthier/js/wood.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/luthier.jpg",
+      "notes": "Officina Serafin",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/luthier/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-millefeuille",
+      "title": "Maison Mille-Feuille",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/millefeuille/index.html",
+        "main.css": "templates/gallery/millefeuille/css/main.css",
+        "BodoniModa.css": "templates/gallery/millefeuille/fonts/BodoniModa.css",
+        "Jost.css": "templates/gallery/millefeuille/fonts/Jost.css",
+        "main.js": "templates/gallery/millefeuille/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/millefeuille.jpg",
+      "notes": "Maison Mille-Feuille",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/millefeuille/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-mothmoon",
+      "title": "The Moth Who Mapped the Moon",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/mothmoon/index.html",
+        "main.css": "templates/gallery/mothmoon/css/main.css",
+        "Alegreya.css": "templates/gallery/mothmoon/fonts/Alegreya.css",
+        "AlegreyaSC.css": "templates/gallery/mothmoon/fonts/AlegreyaSC.css",
+        "Fraunces.css": "templates/gallery/mothmoon/fonts/Fraunces.css",
+        "main.js": "templates/gallery/mothmoon/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/mothmoon.jpg",
+      "notes": "The Moth Who Mapped the Moon",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/mothmoon/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-mycelia",
+      "title": "Mycelia",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/mycelia/index.html",
+        "style.css": "templates/gallery/mycelia/css/style.css",
+        "Fraunces.css": "templates/gallery/mycelia/fonts/Fraunces.css",
+        "SplineSans.css": "templates/gallery/mycelia/fonts/SplineSans.css",
+        "SplineSansMono.css": "templates/gallery/mycelia/fonts/SplineSansMono.css",
+        "main.js": "templates/gallery/mycelia/js/main.js",
+        "mycelium.js": "templates/gallery/mycelia/js/mycelium.js",
+        "ScrollTrigger.min.js": "templates/gallery/mycelia/vendor/ScrollTrigger.min.js",
+        "gsap.min.js": "templates/gallery/mycelia/vendor/gsap.min.js",
+        "pixi.min.js": "templates/gallery/mycelia/vendor/pixi.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/mycelia.jpg",
+      "notes": "Mycelia",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/mycelia/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-nightdrive",
+      "title": "Nightdrive Records",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/nightdrive/index.html",
+        "style.css": "templates/gallery/nightdrive/css/style.css",
+        "ChakraPetch.css": "templates/gallery/nightdrive/fonts/ChakraPetch.css",
+        "Orbitron.css": "templates/gallery/nightdrive/fonts/Orbitron.css",
+        "Syncopate.css": "templates/gallery/nightdrive/fonts/Syncopate.css",
+        "engine.js": "templates/gallery/nightdrive/js/engine.js",
+        "main.js": "templates/gallery/nightdrive/js/main.js",
+        "scene.js": "templates/gallery/nightdrive/js/scene.js",
+        "EffectComposer.js": "templates/gallery/nightdrive/vendor/addons/postprocessing/EffectComposer.js",
+        "MaskPass.js": "templates/gallery/nightdrive/vendor/addons/postprocessing/MaskPass.js",
+        "OutputPass.js": "templates/gallery/nightdrive/vendor/addons/postprocessing/OutputPass.js",
+        "Pass.js": "templates/gallery/nightdrive/vendor/addons/postprocessing/Pass.js",
+        "RenderPass.js": "templates/gallery/nightdrive/vendor/addons/postprocessing/RenderPass.js",
+        "ShaderPass.js": "templates/gallery/nightdrive/vendor/addons/postprocessing/ShaderPass.js",
+        "UnrealBloomPass.js": "templates/gallery/nightdrive/vendor/addons/postprocessing/UnrealBloomPass.js",
+        "CopyShader.js": "templates/gallery/nightdrive/vendor/addons/shaders/CopyShader.js",
+        "LuminosityHighPassShader.js": "templates/gallery/nightdrive/vendor/addons/shaders/LuminosityHighPassShader.js",
+        "OutputShader.js": "templates/gallery/nightdrive/vendor/addons/shaders/OutputShader.js",
+        "three.core.min.js": "templates/gallery/nightdrive/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/nightdrive/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/nightdrive.jpg",
+      "notes": "Nightdrive Records",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/nightdrive/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-nightmarket",
+      "title": "Gōng Sì Night Market",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/nightmarket/index.html",
+        "main.css": "templates/gallery/nightmarket/css/main.css",
+        "BigShoulders.css": "templates/gallery/nightmarket/fonts/BigShoulders.css",
+        "IBMPlexMono.css": "templates/gallery/nightmarket/fonts/IBMPlexMono.css",
+        "NotoSansTC-subset.css": "templates/gallery/nightmarket/fonts/NotoSansTC-subset.css",
+        "VT323.css": "templates/gallery/nightmarket/fonts/VT323.css",
+        "main.js": "templates/gallery/nightmarket/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/nightmarket.jpg",
+      "notes": "Gōng Sì Night Market",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/nightmarket/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-nimbus",
+      "title": "Nimbus",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/nimbus/index.html",
+        "style.css": "templates/gallery/nimbus/css/style.css",
+        "CourierPrime.css": "templates/gallery/nimbus/fonts/CourierPrime.css",
+        "Newsreader.css": "templates/gallery/nimbus/fonts/Newsreader.css",
+        "main.js": "templates/gallery/nimbus/js/main.js",
+        "sky.js": "templates/gallery/nimbus/js/sky.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/nimbus.jpg",
+      "notes": "Nimbus",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/nimbus/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-nordlys",
+      "title": "Nordlys",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/nordlys/index.html",
+        "main.css": "templates/gallery/nordlys/css/main.css",
+        "Archivo.css": "templates/gallery/nordlys/fonts/Archivo.css",
+        "FragmentMono.css": "templates/gallery/nordlys/fonts/FragmentMono.css",
+        "SchibstedGrotesk.css": "templates/gallery/nordlys/fonts/SchibstedGrotesk.css",
+        "aurora.js": "templates/gallery/nordlys/js/aurora.js",
+        "main.js": "templates/gallery/nordlys/js/main.js",
+        "three.core.min.js": "templates/gallery/nordlys/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/nordlys/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/nordlys.jpg",
+      "notes": "Nordlys",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/nordlys/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-ochre",
+      "title": "Ochre",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/ochre/index.html",
+        "main.css": "templates/gallery/ochre/css/main.css",
+        "Archivo.css": "templates/gallery/ochre/fonts/Archivo.css",
+        "OldStandardTT.css": "templates/gallery/ochre/fonts/OldStandardTT.css",
+        "cave.js": "templates/gallery/ochre/js/cave.js",
+        "main.js": "templates/gallery/ochre/js/main.js",
+        "noise.js": "templates/gallery/ochre/js/noise.js",
+        "paintings.js": "templates/gallery/ochre/js/paintings.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/ochre.jpg",
+      "notes": "Ochre",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/ochre/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-orikata",
+      "title": "Orikata",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/orikata/index.html",
+        "main.css": "templates/gallery/orikata/css/main.css",
+        "NotoSerifJP.css": "templates/gallery/orikata/fonts/NotoSerifJP.css",
+        "SplineSansMono.css": "templates/gallery/orikata/fonts/SplineSansMono.css",
+        "ZenKakuGothicNew.css": "templates/gallery/orikata/fonts/ZenKakuGothicNew.css",
+        "main.js": "templates/gallery/orikata/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/orikata.jpg",
+      "notes": "Orikata",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/orikata/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-palimpsest",
+      "title": "Palimpsest Lab",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/palimpsest/index.html",
+        "main.css": "templates/gallery/palimpsest/css/main.css",
+        "Cardo.css": "templates/gallery/palimpsest/fonts/Cardo.css",
+        "EBGaramond.css": "templates/gallery/palimpsest/fonts/EBGaramond.css",
+        "IBMPlexMono.css": "templates/gallery/palimpsest/fonts/IBMPlexMono.css",
+        "UnifrakturMaguntia.css": "templates/gallery/palimpsest/fonts/UnifrakturMaguntia.css",
+        "main.js": "templates/gallery/palimpsest/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/palimpsest.jpg",
+      "notes": "Palimpsest Lab",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/palimpsest/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-pulpzine",
+      "title": "Pulp #7 — Night Shift",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/pulpzine/index.html",
+        "style.css": "templates/gallery/pulpzine/css/style.css",
+        "AlfaSlabOne.css": "templates/gallery/pulpzine/fonts/AlfaSlabOne.css",
+        "BigShouldersDisplay.css": "templates/gallery/pulpzine/fonts/BigShouldersDisplay.css",
+        "SpecialElite.css": "templates/gallery/pulpzine/fonts/SpecialElite.css",
+        "main.js": "templates/gallery/pulpzine/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/pulpzine.jpg",
+      "notes": "Pulp #7 — Night Shift",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/pulpzine/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-quarterworld",
+      "title": "Quarterworld",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/quarterworld/index.html",
+        "main.css": "templates/gallery/quarterworld/css/main.css",
+        "Audiowide.css": "templates/gallery/quarterworld/fonts/Audiowide.css",
+        "Bungee.css": "templates/gallery/quarterworld/fonts/Bungee.css",
+        "Chivo.css": "templates/gallery/quarterworld/fonts/Chivo.css",
+        "IBMPlexMono.css": "templates/gallery/quarterworld/fonts/IBMPlexMono.css",
+        "Monoton.css": "templates/gallery/quarterworld/fonts/Monoton.css",
+        "PermanentMarker.css": "templates/gallery/quarterworld/fonts/PermanentMarker.css",
+        "PressStart2P.css": "templates/gallery/quarterworld/fonts/PressStart2P.css",
+        "Righteous.css": "templates/gallery/quarterworld/fonts/Righteous.css",
+        "game.js": "templates/gallery/quarterworld/js/game.js",
+        "main.js": "templates/gallery/quarterworld/js/main.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/quarterworld.jpg",
+      "notes": "Quarterworld",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/quarterworld/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-qubit",
+      "title": "Qubit",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/qubit/index.html",
+        "main.css": "templates/gallery/qubit/css/main.css",
+        "Archivo.css": "templates/gallery/qubit/fonts/Archivo.css",
+        "IBMPlexMono.css": "templates/gallery/qubit/fonts/IBMPlexMono.css",
+        "Newsreader.css": "templates/gallery/qubit/fonts/Newsreader.css",
+        "bloch.js": "templates/gallery/qubit/js/bloch.js",
+        "lattice.js": "templates/gallery/qubit/js/lattice.js",
+        "main.js": "templates/gallery/qubit/js/main.js",
+        "three.core.min.js": "templates/gallery/qubit/vendor/three.core.min.js",
+        "three.module.min.js": "templates/gallery/qubit/vendor/three.module.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/qubit.jpg",
+      "notes": "Qubit",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/qubit/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-shortwave",
+      "title": "Shortwave",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/shortwave/index.html",
+        "style.css": "templates/gallery/shortwave/css/style.css",
+        "Archivo.css": "templates/gallery/shortwave/fonts/Archivo.css",
+        "DotGothic16.css": "templates/gallery/shortwave/fonts/DotGothic16.css",
+        "IBMPlexMono.css": "templates/gallery/shortwave/fonts/IBMPlexMono.css",
+        "audio.js": "templates/gallery/shortwave/js/audio.js",
+        "main.js": "templates/gallery/shortwave/js/main.js",
+        "receiver.js": "templates/gallery/shortwave/js/receiver.js",
+        "stations.js": "templates/gallery/shortwave/js/stations.js",
+        "waterfall.js": "templates/gallery/shortwave/js/waterfall.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/shortwave.jpg",
+      "notes": "Shortwave",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/shortwave/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-sillage",
+      "title": "Maison Sillage",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/sillage/index.html",
+        "main.css": "templates/gallery/sillage/css/main.css",
+        "Archivo.css": "templates/gallery/sillage/fonts/Archivo.css",
+        "BodoniModa.css": "templates/gallery/sillage/fonts/BodoniModa.css",
+        "main.js": "templates/gallery/sillage/js/main.js",
+        "pixi.min.js": "templates/gallery/sillage/vendor/pixi.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/sillage.jpg",
+      "notes": "Maison Sillage",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/sillage/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-temblor",
+      "title": "Temblor",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/temblor/index.html",
+        "main.css": "templates/gallery/temblor/css/main.css",
+        "Archivo.css": "templates/gallery/temblor/fonts/Archivo.css",
+        "IBMPlexMono.css": "templates/gallery/temblor/fonts/IBMPlexMono.css",
+        "drum.js": "templates/gallery/temblor/js/drum.js",
+        "magnitude.js": "templates/gallery/temblor/js/magnitude.js",
+        "main.js": "templates/gallery/temblor/js/main.js",
+        "map.js": "templates/gallery/temblor/js/map.js",
+        "quake.js": "templates/gallery/temblor/js/quake.js",
+        "d3.min.js": "templates/gallery/temblor/vendor/d3.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/temblor.jpg",
+      "notes": "Temblor",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/temblor/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-velodrome",
+      "title": "Velodromo d’Inverno",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/velodrome/index.html",
+        "style.css": "templates/gallery/velodrome/css/style.css",
+        "Archivo.css": "templates/gallery/velodrome/fonts/Archivo.css",
+        "ChivoMono.css": "templates/gallery/velodrome/fonts/ChivoMono.css",
+        "main.js": "templates/gallery/velodrome/js/main.js",
+        "track.js": "templates/gallery/velodrome/js/track.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/velodrome.jpg",
+      "notes": "Velodromo d’Inverno",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/velodrome/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-vitrail",
+      "title": "Atelier Vitrail",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/vitrail/index.html",
+        "main.css": "templates/gallery/vitrail/css/main.css",
+        "Cinzel.css": "templates/gallery/vitrail/fonts/Cinzel.css",
+        "CourierPrime.css": "templates/gallery/vitrail/fonts/CourierPrime.css",
+        "EBGaramond.css": "templates/gallery/vitrail/fonts/EBGaramond.css",
+        "glass.js": "templates/gallery/vitrail/js/glass.js",
+        "rose.js": "templates/gallery/vitrail/js/rose.js",
+        "site.js": "templates/gallery/vitrail/js/site.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/vitrail.jpg",
+      "notes": "Atelier Vitrail",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/vitrail/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "gallery-windborne",
+      "title": "Windborne",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "index.html": "templates/gallery/windborne/index.html",
+        "style.css": "templates/gallery/windborne/css/style.css",
+        "Newsreader.css": "templates/gallery/windborne/fonts/Newsreader.css",
+        "SplineSansMono.css": "templates/gallery/windborne/fonts/SplineSansMono.css",
+        "main.js": "templates/gallery/windborne/js/main.js",
+        "d3.min.js": "templates/gallery/windborne/vendor/d3.min.js"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/gallery/shots/windborne.jpg",
+      "notes": "Windborne",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/gallery/windborne/index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-001-aurora-glass",
+      "title": "Lumen — Ambient Light OS",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "001-aurora-glass.html": "templates/fable51/001-aurora-glass.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/001-aurora-glass.jpg",
+      "notes": "A quiet, luxurious glassmorphism hero where slow, hue-shifting aurora ribbons drift behind frosted panels that lean gently with the cursor. The composition relies on generous whitespace, a single shimmering word in the headline, and a small cast of accent colours to feel premium rather than busy,",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/001-aurora-glass.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-002-brutalist-manifesto",
+      "title": "HONEST DESIGN — A Manifesto in Nine Parts",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "002-brutalist-manifesto.html": "templates/fable51/002-brutalist-manifesto.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/002-brutalist-manifesto.jpg",
+      "notes": "A loud, honest, paper-and-ink manifesto page where every box admits it is a box. Massive compressed uppercase type, raw monospace copy, 4px black rules and hard offset shadows are punctuated by only two accent colours, and the deliberately broken grid, spinning asterisk and distressed red stamp g",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/002-brutalist-manifesto.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-003-neumorphic-audio-console",
+      "title": "Softdesk 4 — Neumorphic Audio Console",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "003-neumorphic-audio-console.html": "templates/fable51/003-neumorphic-audio-console.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/003-neumorphic-audio-console.jpg",
+      "notes": "A calm, tactile mixing desk carved from a single sheet of warm grey, where every knob, fader, switch and button reads as either extruded or pressed into the surface purely through paired light and dark shadows. The controls are genuinely operable and their state feeds a living signal engine so th",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/003-neumorphic-audio-console.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-004-neon-cyberpunk-terminal",
+      "title": "KESTREL//OS — Boot Terminal",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "004-neon-cyberpunk-terminal.html": "templates/fable51/004-neon-cyberpunk-terminal.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/004-neon-cyberpunk-terminal.jpg",
+      "notes": "A theatrical, fully offline hacker-terminal experience: a CRT-textured black screen where a fictional OS boots itself with typewriter checks and progress bars before handing control to an interactive prompt, while the header glitches with magenta and cyan fringing, a wireframe icosahedron turns i",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/004-neon-cyberpunk-terminal.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-005-liquid-metal-blob",
+      "title": "MERCURY — Liquid Metal Study",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "005-liquid-metal-blob.html": "templates/fable51/005-liquid-metal-blob.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/005-liquid-metal-blob.jpg",
+      "notes": "A meditative, full-screen study in fake physically based shading: pools of quicksilver glide across dark charcoal, fusing and splitting along a metaball threshold while a painted horizon slides across their skins, complete with a razor-bright horizon line, cool rim light and a hard specular glint",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/005-liquid-metal-blob.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-006-particle-constellation",
+      "title": "Constellation — An Interactive Particle Field",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "006-particle-constellation.html": "templates/fable51/006-particle-constellation.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/006-particle-constellation.jpg",
+      "notes": "A meditative full-screen constellation simulator on a navy void, where hundreds of twinkling particles drift on a slow current, weave periwinkle threads with their neighbours, lean toward or away from the cursor, and scatter in glowing rings when clicked — framed by a thin serif title, a monospac",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/006-particle-constellation.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-007-editorial-magazine-spread",
+      "title": "The Quiet Architecture of Fog — Issue 14 · Margin",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "007-editorial-magazine-spread.html": "templates/fable51/007-editorial-magazine-spread.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/007-editorial-magazine-spread.jpg",
+      "notes": "A cream-paper editorial feature with a towering black serif headline, an italic standfirst, a drop-capped essay flowing through one to three hairline-ruled columns, two column-spanning italic pull quotes, three abstract slate-and-bone \\",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/007-editorial-magazine-spread.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-008-minimal-luxury-watch",
+      "title": "Halden — Meridian 38 · Automatic",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "008-minimal-luxury-watch.html": "templates/fable51/008-minimal-luxury-watch.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/008-minimal-luxury-watch.jpg",
+      "notes": "An ultra-minimal, near-black luxury product page built around a large, genuinely functional analog watch — brushed conic-gradient steel bezel, leather straps with stitch lines, a Roman-numeral dial with a sweeping gold seconds hand, glass reflection and live date — beside a quiet column of tracke",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/008-minimal-luxury-watch.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-009-morphing-gradient-mesh",
+      "title": "Breathe — A Living Gradient Mesh",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "009-morphing-gradient-mesh.html": "templates/fable51/009-morphing-gradient-mesh.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/009-morphing-gradient-mesh.jpg",
+      "notes": "A full-screen, ever-shifting mesh of five heavily blurred, screen-blended colour blobs drifting on slow eased orbits beneath a flickering canvas grain and a soft vignette, with a giant italic serif word crossfading every few seconds through a sequence of breathing prompts, a three-palette switche",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/009-morphing-gradient-mesh.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-010-paper-cut-layers",
+      "title": "Valley of Paper — A Layered Paper-Cut Dusk",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "010-paper-cut-layers.html": "templates/fable51/010-paper-cut-layers.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/010-paper-cut-layers.jpg",
+      "notes": "A storybook paper-cut valley — eight stacked SVG sheets of mountains, hills, pines, a cabin and a deer, each with a soft cut-card shadow — beneath a paper sun, a rising crescent moon, and slow drifting paper clouds, where the pointer or device tilt shifts the layers at different depths and a grad",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/010-paper-cut-layers.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-011-retro-crt-arcade",
+      "title": "NEON DRIFT — Attract Mode",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "011-retro-crt-arcade.html": "templates/fable51/011-retro-crt-arcade.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/011-retro-crt-arcade.jpg",
+      "notes": "A love letter to arcade cabinets: a chunky charcoal bezel frames a glowing green phosphor screen dressed with scanlines, aperture grille, vignette, roll bar and glass sheen, presenting a pixel logo, a keyboard-navigable menu, a cycling hi-score table, a blinking INSERT COIN, and a genuinely playa",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/011-retro-crt-arcade.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-012-orbital-solar-system",
+      "title": "Orbit — A CSS 3D Solar System",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "012-orbital-solar-system.html": "templates/fable51/012-orbital-solar-system.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/012-orbital-solar-system.jpg",
+      "notes": "A tranquil, planetarium-like solar system in which eight CSS-textured planets and Earth's moon circle a glowing corona-wrapped Sun on tilted 3D rings at their true relative speeds, seen from a draggable camera against a generated starfield, with a frosted-glass info card of real planetary facts o",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/012-orbital-solar-system.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-013-flow-field-ink",
+      "title": "Sumi Field — Generative Flow-Field Ink",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "013-flow-field-ink.html": "templates/fable51/013-flow-field-ink.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/013-flow-field-ink.jpg",
+      "notes": "A minimal ink-painting studio where seeded simplex noise guides thousands of tapering, dry-brush strokes across generated rice paper in three tonal passes, watched over by a vertical red seal bearing the seed number, with palette, turbulence, live particle flow, and PNG export controls in a quiet",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/013-flow-field-ink.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-014-kinetic-typography-poem",
+      "title": "Nocturne for the Sea — a kinetic poem",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "014-kinetic-typography-poem.html": "templates/fable51/014-kinetic-typography-poem.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/014-kinetic-typography-poem.jpg",
+      "notes": "A quiet nocturne in nine full-screen movements where each stanza of an original sea poem arrives through a different kinetic gesture — rising letters, sliding words, stretching tracking, 3D hinging, liquid fill, blur-surfacing, scatter-and-converge, sine-wave tide, and a final settling — under a ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/014-kinetic-typography-poem.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-015-isometric-city",
+      "title": "Little Meridian — An Isometric City Block",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "015-isometric-city.html": "templates/fable51/015-isometric-city.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/015-isometric-city.jpg",
+      "notes": "A charming, pastel isometric city block built from CSS cuboids, where windows randomly flicker warm at night, long shadows swing with a simulated sun, glowing cars circle the streets, a pink neon sign bobs above a food hall, and any building springs up on hover to introduce itself, with pause, ra",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/015-isometric-city.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-016-fluid-smoke-touch",
+      "title": "Ether — Fluid Smoke Canvas",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "016-fluid-smoke-touch.html": "templates/fable51/016-fluid-smoke-touch.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/016-fluid-smoke-touch.jpg",
+      "notes": "Ether is a dark, meditative full-screen canvas where the viewer paints with light: every drag pours slowly cycling neon dye into an incompressible fluid that curls, folds, and fades, while two invisible currents keep the void gently stirring. A restrained serif title and a frosted glass control c",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/016-fluid-smoke-touch.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-017-data-art-heartbeat",
+      "title": "Pulse — A Portrait of One Heartbeat",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "017-data-art-heartbeat.html": "templates/fable51/017-data-art-heartbeat.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/017-data-art-heartbeat.jpg",
+      "notes": "Pulse is a quiet monitoring room rendered as art — a live ECG pen writes across glowing graph paper while a ring gauge, a breathing orb, and a day-long heart-rate landscape fill in the rest of a body's story; a three-way mode switch shifts the entire dashboard between the mint calm of rest, the c",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/017-data-art-heartbeat.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-018-bauhaus-composer",
+      "title": "Komposition — Bauhaus Poster Composer",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "018-bauhaus-composer.html": "templates/fable51/018-bauhaus-composer.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/018-bauhaus-composer.jpg",
+      "notes": "Komposition is a small design studio in a page: a strict grid, three primaries, five primitive shapes, and a seeded algorithm that arranges them into a fresh Bauhaus poster on demand, presented as a real sheet of textured paper beside a bold typographic manifesto column with wipe-fill buttons and",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/018-bauhaus-composer.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-019-zen-garden-sand",
+      "title": "Karesansui — A Garden of Raked Sand",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "019-zen-garden-sand.html": "templates/fable51/019-zen-garden-sand.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/019-zen-garden-sand.jpg",
+      "notes": "Karesansui turns the browser into a tray of warm, finely grained sand where the visitor's gestures become embossed rake grooves that flow around three dark stones, while the shadow of an unseen branch crosses the garden so slowly that time itself seems to be part of the composition; minimal serif",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/019-zen-garden-sand.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-020-glitch-art-portrait",
+      "title": "Signal Loss — Generative Glitch Portrait",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "020-glitch-art-portrait.html": "templates/fable51/020-glitch-art-portrait.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/020-glitch-art-portrait.jpg",
+      "notes": "Signal Loss hangs a procedurally painted portrait — nothing but ellipses, gradients, and grain — inside a corrupted transmission that tears it into shifted slices, split color channels, misplaced macroblocks, smeared ghosts of previous frames, and sudden inversions, all arriving in unpredictable ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/020-glitch-art-portrait.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-021-holographic-card-gallery",
+      "title": "Aurelian Codex — Holographic Card Gallery",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "021-holographic-card-gallery.html": "templates/fable51/021-holographic-card-gallery.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/021-holographic-card-gallery.jpg",
+      "notes": "A dark, jewel-box gallery of six fantasy trading cards that behave like real holographic foil: they tilt toward the pointer in 3D, a rainbow foil sheet and glitter pattern slide across the artwork as the angle changes, a specular highlight follows the fingertip, and the gilded frame glints. Click",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/021-holographic-card-gallery.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-022-scroll-storytelling-ocean",
+      "title": "Descent — From the Sunlit Surface to the Challenger Deep",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "022-scroll-storytelling-ocean.html": "templates/fable51/022-scroll-storytelling-ocean.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/022-scroll-storytelling-ocean.jpg",
+      "notes": "A vertical descent through the ocean's five pelagic zones, told through a fixed world that darkens as you scroll: turquoise becomes indigo becomes black, light rays dissolve, a depth meter and instruments count metres, pressure and temperature, and silhouetted sea life drifts past at parallax dep",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/022-scroll-storytelling-ocean.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-023-weather-dashboard-elegant",
+      "title": "Port Ellery — Weather",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "023-weather-dashboard-elegant.html": "templates/fable51/023-weather-dashboard-elegant.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/023-weather-dashboard-elegant.jpg",
+      "notes": "A calm, editorial weather dashboard whose entire mood—background wash, accent colour, card tint—changes with the selected condition, anchored by a large hand-drawn animated weather icon and a serif temperature. Supporting instruments (smooth hourly curve, seven-day strip, wind compass, radial com",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/023-weather-dashboard-elegant.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-024-voronoi-stained-glass",
+      "title": "Rose of Cells — A Voronoi Stained-Glass Window",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "024-voronoi-stained-glass.html": "templates/fable51/024-voronoi-stained-glass.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/024-voronoi-stained-glass.jpg",
+      "notes": "A generative gothic lancet window whose panes are Voronoi cells filled with jewel-toned glass, each pane shaded to look thicker at the edges and streaked like hand-rolled glass, all bound by heavy lead lines and framed by a pointed arch. A slow sheet of light sweeps across the panes, coloured lig",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/024-voronoi-stained-glass.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-025-typewriter-noir",
+      "title": "The Castellane Photograph — A Noir Vignette",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "025-typewriter-noir.html": "templates/fable51/025-typewriter-noir.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/025-typewriter-noir.jpg",
+      "notes": "A black-and-white detective's office at two in the morning—rain on the window, blinds throwing amber bars across the desk, a cigarette smoking itself in the ashtray—where a short branching noir story types itself onto a sheet of paper with the uneven rhythm of a real machine, including sticky key",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/025-typewriter-noir.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-026-swiss-grid-poster",
+      "title": "Form Follows — Lecture Series 2026 · Swiss Grid Poster",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "026-swiss-grid-poster.html": "templates/fable51/026-swiss-grid-poster.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/026-swiss-grid-poster.jpg",
+      "notes": "A precise, high-contrast typographic poster where a single red accent, an enormous numeral and overlapping translucent plates create depth without decoration; the page doubles as a teaching artifact by exposing its own grid and re-composing itself on demand.\\n\\nTECHNIQUES:\\n- 12-column × 24-row CSS ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/026-swiss-grid-poster.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-027-lava-lamp-css",
+      "title": "Groovy Glow — Three CSS Lava Lamps",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "027-lava-lamp-css.html": "templates/fable51/027-lava-lamp-css.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/027-lava-lamp-css.jpg",
+      "notes": "A cozy, nostalgic diorama where three brass-capped lava lamps glow against period wallpaper, their wax blobs merging and dividing through a pure CSS/SVG goo effect while soft light pools on the floor and the groovy gradient title hovers above.\\n\\nTECHNIQUES:\\n- SVG goo filter (feGaussianBlur + feCol",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/027-lava-lamp-css.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-028-generative-mandala",
+      "title": "Kaleido — Symmetric Mandala Studio",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "028-generative-mandala.html": "templates/fable51/028-generative-mandala.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/028-generative-mandala.jpg",
+      "notes": "A meditative digital drawing instrument where every gesture blossoms into a glowing radial pattern on a charcoal void, with a glassy pill toolbar and an autonomous mode that grows intricate multi-ring mandalas from noise.\\n\\nTECHNIQUES:\\n- 2D canvas with per-copy setTransform for rotation and mirror",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/028-generative-mandala.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-029-space-warp-tunnel",
+      "title": "Jumpgate — Hyperspace Warp Tunnel",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "029-space-warp-tunnel.html": "templates/fable51/029-space-warp-tunnel.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/029-space-warp-tunnel.jpg",
+      "notes": "A dark, high-contrast science-fiction jump sequence where star streaks stretch, a glowing wireframe tunnel rushes past and the horizon blooms white as the pilot holds the throttle, framed by a restrained monospace flight HUD.\\n\\nTECHNIQUES:\\n- Pseudo-3D perspective projection of a star field with pe",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/029-space-warp-tunnel.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-030-ukiyo-e-great-wave",
+      "title": "Nami no Yume — An Animated Ukiyo-e Seascape",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "030-ukiyo-e-great-wave.html": "templates/fable51/030-ukiyo-e-great-wave.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/030-ukiyo-e-great-wave.jpg",
+      "notes": "A living woodblock print in which Prussian-blue swells with clawed cream foam roll beneath a pale mountain and drifting boats, complete with paper grain, a vermilion seal and vertical calligraphy, and a hover effect that lets the carved colour blocks slip out of register.\\n\\nTECHNIQUES:\\n- Inline SV",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/030-ukiyo-e-great-wave.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-031-monochrome-portfolio",
+      "title": "Ines Varga — Art Director",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "031-monochrome-portfolio.html": "templates/fable51/031-monochrome-portfolio.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/031-monochrome-portfolio.jpg",
+      "notes": "A severe, gallery-grade black-and-white portfolio that relies on typography, hairlines and a single warm grey to carry the entire visual identity, then layers in quiet, precise motion — a name that misregisters on hover, a cursor that becomes a \\",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/031-monochrome-portfolio.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-032-synth-wave-visualizer",
+      "title": "NEON//OSC — Playable Synth",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "032-synth-wave-visualizer.html": "templates/fable51/032-synth-wave-visualizer.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/032-synth-wave-visualizer.jpg",
+      "notes": "A neon-soaked, fully playable software synthesizer that generates every sound and every pixel in the browser — a glowing keyboard, tactile knob and toggles, waveform selector, and two live canvas visualizers (a gradient oscilloscope and a radial spectrum bloom) rendered in hot pink, lavender and ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/032-synth-wave-visualizer.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-033-double-pendulum-lab",
+      "title": "Double Pendulum Laboratory — Chaos Instrument No. 7",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "033-double-pendulum-lab.html": "templates/fable51/033-double-pendulum-lab.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/033-double-pendulum-lab.jpg",
+      "notes": "A charcoal-and-brass instrument panel where a real RK4 double pendulum swings beneath a hatched pivot, its second bob painting a tapering rainbow ribbon, while a ruled laboratory notebook beside it lays out the Lagrangian equations in italic brass — and a copper twin offset by a thousandth of a r",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/033-double-pendulum-lab.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-034-vaporwave-sunset",
+      "title": "ＬＵＮＡＲ ＷＩＮＤ — Vaporwave Sunset",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "034-vaporwave-sunset.html": "templates/fable51/034-vaporwave-sunset.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/034-vaporwave-sunset.jpg",
+      "notes": "A glowing vaporwave tableau — a striped gradient sun sinking into a pink haze above an endless cyan-and-pink neon grid that rushes toward the viewer, flanked by swaying palm silhouettes, watched over by a floating marble bust, and captioned by chrome full-width lettering — all controlled from a p",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/034-vaporwave-sunset.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-035-art-deco-invitation",
+      "title": "The Meridian Ball — An Invitation",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "035-art-deco-invitation.html": "templates/fable51/035-art-deco-invitation.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/035-art-deco-invitation.jpg",
+      "notes": "A jet-black, gold-leafed Art Deco invitation card — sunburst rays turning behind a compass medallion, stepped borders, chevron bands and fan corners framing widely tracked serif lettering that shimmers like brushed metal — which pivots in three dimensions to reveal an elegant RSVP reply card, whi",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/035-art-deco-invitation.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-036-terrazzo-pattern-lab",
+      "title": "Terrazzo Pattern Lab — Composite Stone Studio",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "036-terrazzo-pattern-lab.html": "templates/fable51/036-terrazzo-pattern-lab.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/036-terrazzo-pattern-lab.jpg",
+      "notes": "A warm, gallery-like generative tool where a seeded canvas algorithm pours seamless terrazzo tiles from curated chip palettes, exposes tactile sliders and palette cards for tuning density, chip scale, speckle and binder colour, and immediately wraps the resulting texture around CSS-built mug, pho",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/036-terrazzo-pattern-lab.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-037-northern-lights-canvas",
+      "title": "Northern Lights — Lake Inari, 68.9° N",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "037-northern-lights-canvas.html": "templates/fable51/037-northern-lights-canvas.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/037-northern-lights-canvas.jpg",
+      "notes": "A meditative full-screen canvas landscape in which layered noise-driven curtains of green and violet light drift over a black pine horizon and are mirrored in a still, faintly rippling lake, with twinkling stars, occasional meteors and slow snowfall, framed by a sparse serif caption and a single ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/037-northern-lights-canvas.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-038-origami-fold-menu",
+      "title": "Origami Fold Menu — Kami & Fold Paper Studio",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "038-origami-fold-menu.html": "templates/fable51/038-origami-fold-menu.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/038-origami-fold-menu.jpg",
+      "notes": "A restrained paper-studio landing page whose navigation is a sculpted packet of five coloured sheets that swing out on vertical hinges and then drop their content in accordion folds, with two-sided textured paper, angle-driven shading, sequential staggering and full keyboard access, so the menu i",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/038-origami-fold-menu.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-039-pixel-art-studio",
+      "title": "Pixel Art Studio — Sprite Editor",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "039-pixel-art-studio.html": "templates/fable51/039-pixel-art-studio.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/039-pixel-art-studio.jpg",
+      "notes": "A polished dark-mode sprite editor where a crisp DPR-aware pixel grid, a curated 32-colour palette, six real drawing tools with mirror symmetry, undo/redo and nearest-neighbour PNG export are wrapped in soft glowing panels and pill controls, with live 1×/2× previews and a toggleable CRT-styled he",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/039-pixel-art-studio.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-040-topographic-contours",
+      "title": "Living Landscape — Animated Topographic Contours, Sheet 040",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "040-topographic-contours.html": "templates/fable51/040-topographic-contours.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/040-topographic-contours.jpg",
+      "notes": "A full-screen, ever-shifting topographic map in which a time-evolving noise heightfield is rendered as hillshaded relief and traced by marching-squares contour lines, with thicker labelled index contours, a cursor spotlight that reads elevation, slope and aspect, three cartographic palettes and a",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/040-topographic-contours.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-041-spiral-galaxy-particles",
+      "title": "NGC 7741 — Spiral Galaxy Particle Observatory",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "041-spiral-galaxy-particles.html": "templates/fable51/041-spiral-galaxy-particles.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/041-spiral-galaxy-particles.jpg",
+      "notes": "A full-screen additive-blended particle galaxy with two logarithmic spiral arms, warm core, blue star-forming knots and red outer dust, rotating differentially beneath a restrained observatory HUD whose statistics count up on load. The viewer tilts and spins the disk by dragging, zooms by scrolli",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/041-spiral-galaxy-particles.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-042-vintage-radio-tuner",
+      "title": "Marconi Meridian 55 — Vintage Radio Tuner",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "042-vintage-radio-tuner.html": "templates/fable51/042-vintage-radio-tuner.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/042-vintage-radio-tuner.jpg",
+      "notes": "A photoreal-feeling Bakelite radio built from CSS gradients and inline SVG: a glowing amber medium-wave dial with European city names, a draggable red needle and a big rotary tuning knob, a display window that hisses with canvas static between stations and lights a station card with a fictional p",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/042-vintage-radio-tuner.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-043-life-garden-automaton",
+      "title": "The Garden Automaton — Conway's Life as a Living Bed",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "043-life-garden-automaton.html": "templates/fable51/043-life-garden-automaton.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/043-life-garden-automaton.jpg",
+      "notes": "A full-viewport Game of Life whose cells are luminous rounded blooms colouring from seedling green through coral and violet to elder gold as they age, leaving fading soil stains when they die, all framed with botanical-journal serif typography, a tempo slider, live generation and population count",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/043-life-garden-automaton.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-044-honeycomb-hex-nav",
+      "title": "Apiary Studio — Honeycomb Navigation",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "044-honeycomb-hex-nav.html": "templates/fable51/044-honeycomb-hex-nav.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/044-honeycomb-hex-nav.jpg",
+      "notes": "A viewport-filling honeycomb of CSS clip-path hexagons that lift, brighten and tilt toward the cursor with a rippling ease, six golden cells forming a navigation ring that morph into a rounded content card when chosen while the rest of the comb dims, all bathed in deep amber with a slow drifting ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/044-honeycomb-hex-nav.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-045-cinematic-title-sequence",
+      "title": "The Long Meridian — Title Sequence",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "045-cinematic-title-sequence.html": "templates/fable51/045-cinematic-title-sequence.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/045-cinematic-title-sequence.jpg",
+      "notes": "A letterboxed, fully time-driven film title sequence — grain, drifting fog, a growing horizon line, fading cast names, a blurred-to-sharp title with a light sweep and expanding tracking, a passing lens flare, thirty seconds of rolling crew credits and an end card — controlled by a cinematic timel",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/045-cinematic-title-sequence.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-046-spectrum-palette-studio",
+      "title": "Spectrum — Palette Studio",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "046-spectrum-palette-studio.html": "templates/fable51/046-spectrum-palette-studio.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/046-spectrum-palette-studio.jpg",
+      "notes": "A refined color-palette workstation on a translucent, hue-tinted white canvas, where a draggable hue/saturation plane and lightness slider drive five harmony-derived swatches, a WCAG contrast table, a live-themed mini UI card, and a CSS-variables export — every surface of the page breathing gentl",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/046-spectrum-palette-studio.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-047-glass-music-player",
+      "title": "Lumen — Glass Music Player",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "047-glass-music-player.html": "templates/fable51/047-glass-music-player.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/047-glass-music-player.jpg",
+      "notes": "A mobile-first frosted-glass music player floating over a slowly rotating, heavily blurred album-color disc, where each of eight fictional tracks carries its own gradient identity that washes through the vinyl, equalizer, progress bar and play button whenever the song changes, complete with real-",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/047-glass-music-player.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-048-brutalist-archive-index",
+      "title": "ARCHIVE / 1972–2026",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "048-brutalist-archive-index.html": "templates/fable51/048-brutalist-archive-index.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/048-brutalist-archive-index.jpg",
+      "notes": "A stark black-on-white archive index where a monospace table of forty fictional holdings meets rigorous Helvetica headlines, hairline rules, a live clock and a huge sticky masthead; each row hovered inverts to black and conjures a unique procedural artifact — layered CSS gradient patterns seeded ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/048-brutalist-archive-index.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-049-fireflies-night-meadow",
+      "title": "Night Meadow — Fireflies",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "049-fireflies-night-meadow.html": "templates/fable51/049-fireflies-night-meadow.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/049-fireflies-night-meadow.jpg",
+      "notes": "An immersive nocturnal meadow where hundreds of procedurally drawn SVG grass blades sway in staggered rhythm beneath a moonlit gradient sky and rolling hills, while dozens of canvas fireflies wander and pulse in soft yellow-green light, scattering from the cursor's breeze, bursting into new swarm",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/049-fireflies-night-meadow.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-050-clock-collection",
+      "title": "Twelve Ways to Tell the Time — A Clock Collection",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "050-clock-collection.html": "templates/fable51/050-clock-collection.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/050-clock-collection.jpg",
+      "notes": "A dark, serif-framed gallery of twelve live clocks, each on a card with its own palette and material — Swiss railway enamel, glowing word grid, binary LEDs, daylight arc, orange nixie glass, orbiting rings, split-flap cards, polar dots, plain English prose, a 24-hour day/night dial, an emptying h",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/050-clock-collection.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-051-mondrian-composer",
+      "title": "Composer — A De Stijl Generator",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "051-mondrian-composer.html": "templates/fable51/051-mondrian-composer.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/051-mondrian-composer.jpg",
+      "notes": "A quiet, gallery-lit generative painting: a black-gutter grid of off-white canvas planes with a few decisive primaries, framed and hung on a plaster wall under a soft spotlight, with an authentic museum wall plate that rewrites its own title as you recolor the work.\\n\\nTECHNIQUES:\\n- CSS Grid with `",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/051-mondrian-composer.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-052-rain-on-window",
+      "title": "Night Window — Rain on Glass",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "052-rain-on-window.html": "templates/fable51/052-rain-on-window.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/052-rain-on-window.jpg",
+      "notes": "A cinematic, cozy loop of rain running down a night window: a blurred city of twinkling bokeh behind the pane, physically plausible refractive raindrops that grow, merge, slide and streak through condensation, and a warm lamp reflected faintly in the glass — with the viewer able to wipe the fog b",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/052-rain-on-window.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-053-mandelbrot-explorer",
+      "title": "Mandelbrot Explorer — Progressive Fractal Renderer",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "053-mandelbrot-explorer.html": "templates/fable51/053-mandelbrot-explorer.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/053-mandelbrot-explorer.jpg",
+      "notes": "A crisp, dark, instrument-like fractal viewer: a multi-threaded, progressively refining Mandelbrot canvas with smooth continuous coloring and four curated palettes, framed by frosted glass panels, monospaced coordinate readouts, and a strip of thumbnail bookmarks leading to the set's most celebra",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/053-mandelbrot-explorer.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-054-magnetic-microinteractions",
+      "title": "Small Joys — Ten Microinteractions",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "054-magnetic-microinteractions.html": "templates/fable51/054-magnetic-microinteractions.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/054-magnetic-microinteractions.jpg",
+      "notes": "A bright, restrained gallery of ten tactile UI moments — magnetic pulls, liquid squashes, drawn checks, particle bursts and morphing progress — each isolated on a card with a short caption, tuned with spring physics so every element feels like it has weight and rubbery life.\\n\\nTECHNIQUES:\\n- Shared",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/054-magnetic-microinteractions.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-055-newspaper-front-page",
+      "title": "The Meridian Gazette — Thursday, October 14, 1926",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "055-newspaper-front-page.html": "templates/fable51/055-newspaper-front-page.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/055-newspaper-front-page.jpg",
+      "notes": "A convincingly aged 1926 broadsheet — coffee-ringed, grain-textured and creased — with a blackletter masthead, justified multi-column fictional news of a transatlantic airship, a hatched SVG engraving, weather and stock boxes, quaint classifieds and a distressed red \\",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/055-newspaper-front-page.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-056-cube-carousel-3d",
+      "title": "Halden & Voss — Six Works in Concrete, Timber and Light",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "056-cube-carousel-3d.html": "templates/fable51/056-cube-carousel-3d.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/056-cube-carousel-3d.jpg",
+      "notes": "A monumental, gallery-like 3D carousel where an architecture studio's six projects are printed as bold graphic posters on the faces of a rotating hexagonal prism, standing on a mirrored concrete floor under a drifting amber light. The mood is quiet, heavy and precise — concrete, steel and warm br",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/056-cube-carousel-3d.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-057-lsystem-tree-growth",
+      "title": "Arbor recursiva — A Generative L-System Botanical Plate",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "057-lsystem-tree-growth.html": "templates/fable51/057-lsystem-tree-growth.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/057-lsystem-tree-growth.jpg",
+      "notes": "A living botanical illustration: a stochastic L-system tree grows branch by branch on aged paper inside an engraved frame, with its Latin name and its own grammar printed as the plate caption. Seasons repaint the canopy from cherry-pink to amber to snow, the wind makes the whole hierarchy sway, a",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/057-lsystem-tree-growth.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-058-led-matrix-marquee",
+      "title": "DOTMATRIX-7 — LED Marquee Controller",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "058-led-matrix-marquee.html": "templates/fable51/058-led-matrix-marquee.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/058-led-matrix-marquee.jpg",
+      "notes": "A lovingly detailed emulation of a station-platform LED sign: warm amber dots glow behind glass in a brushed-steel bezel with real screws, scrolling whatever the user types in a hand-drawn 5×7 pixel font, while a second display keeps time. The console beneath feels like industrial hardware — segm",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/058-led-matrix-marquee.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-059-coastal-luxury-hotel",
+      "title": "Casa Maré — A Quiet House Above the Atlantic",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "059-coastal-luxury-hotel.html": "templates/fable51/059-coastal-luxury-hotel.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/059-coastal-luxury-hotel.jpg",
+      "notes": "A serene, editorial hotel website where the sea is rendered in code: a gradient sky, a breathing sun glint and three drifting SVG wave bands set the scene, and everything below — abstract room \\",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/059-coastal-luxury-hotel.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-060-digital-rain-typeface",
+      "title": "RAIN.TYPE — Digital Rain as Typographic Art",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "060-digital-rain-typeface.html": "templates/fable51/060-digital-rain-typeface.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/060-digital-rain-typeface.jpg",
+      "notes": "A meditative, elegant take on falling code: columns of invented glyphs and letters pour down in jade, amber, ice or rose, each with a bright glowing head and a long dissolving tail, until the visitor types a phrase and watches the rain gather itself into words — letters snapping into place with a",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/060-digital-rain-typeface.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-061-leather-field-notebook",
+      "title": "Field Notebook — The Saltmarsh Walk",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "061-leather-field-notebook.html": "templates/fable51/061-leather-field-notebook.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/061-leather-field-notebook.jpg",
+      "notes": "A tactile, romantic object page: a well-loved leather notebook that opens in true 3D to reveal ruled cream pages filled with slanting blue handwriting, pressed flowers, a taped-in polaroid and coffee rings, telling the small story of a weekend's walk along a saltmarsh coast, with realistic page t",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/061-leather-field-notebook.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-062-harmonograph-drawing",
+      "title": "The Harmonograph — A Pendulum Drawing Instrument",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "062-harmonograph-drawing.html": "templates/fable51/062-harmonograph-drawing.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/062-harmonograph-drawing.jpg",
+      "notes": "A luminous, meditative instrument page where glowing decaying pendulum curves bloom slowly on a smoked-glass plate set into a mahogany bed, controlled from an engraved brass panel of sliders, ink swatches and pressed-bronze buttons — equal parts Victorian laboratory and generative art tool.\\n\\nTECH",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/062-harmonograph-drawing.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-063-holographic-concert-ticket",
+      "title": "NOVA SYNDICATE — Holographic Admission",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "063-holographic-concert-ticket.html": "templates/fable51/063-holographic-concert-ticket.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/063-holographic-concert-ticket.jpg",
+      "notes": "A luxurious, oversized holographic admission ticket for a fictional synth-pop act, glowing under aubergine stage haze, that tilts in 3D toward your hand, shimmers with a masked rainbow foil and glare, and can be physically torn along its perforation with a satisfying, jittery, physics-driven flop",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/063-holographic-concert-ticket.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-064-desert-dunes-parallax",
+      "title": "Sahel Meridian — Dunes at Golden Hour",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "064-desert-dunes-parallax.html": "templates/fable51/064-desert-dunes-parallax.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/064-desert-dunes-parallax.jpg",
+      "notes": "A serene, cinematic desert vista built entirely from gradients, SVG curves and canvas particles: six graduated dune silhouettes drift in parallax under a sun that sinks through a sixty-second sunset, the horizon wavers with heat shimmer, sand streams across the foreground on a gusting wind, and a",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/064-desert-dunes-parallax.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-065-neural-network-visualizer",
+      "title": "Synapse — A Living Neural Network",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "065-neural-network-visualizer.html": "templates/fable51/065-neural-network-visualizer.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/065-neural-network-visualizer.jpg",
+      "notes": "A glowing, data-true visualization of a five-layer neural network learning XOR-like problems in real time: weights thicken and flip between cyan and magenta as backpropagation runs, activation pulses stream across the Bézier synapses on demand, a loss curve draws itself, and a decision-boundary h",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/065-neural-network-visualizer.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-066-typographic-word-clock",
+      "title": "Word Clock — A Typographic Time Poem",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "066-typographic-word-clock.html": "templates/fable51/066-typographic-word-clock.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/066-typographic-word-clock.jpg",
+      "notes": "A meditative, museum-quality word clock: a glowing grid of heavy geometric letters spelling out the time in words, floating over a sky whose colours drift with the actual hour, accompanied by a quietly generated line of poetry about the moment of day, and celebrated each minute with a soft rain o",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/066-typographic-word-clock.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-067-cosmic-cursor-trail",
+      "title": "Stardust — Cosmic Cursor Trail",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "067-cosmic-cursor-trail.html": "templates/fable51/067-cosmic-cursor-trail.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/067-cosmic-cursor-trail.jpg",
+      "notes": "A black void that remembers every gesture as luminous dust: moving the pointer scatters additive-glow particles that inherit its speed and slowly change colour, a spring-lagged comet chases the hand, holding the button winds a swirling vortex that bursts on release, and when the viewer rests, a g",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/067-cosmic-cursor-trail.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-068-kaleidoscope-mirror",
+      "title": "Kaleidoscope — A Brass Eyepiece of Living Glass",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "068-kaleidoscope-mirror.html": "templates/fable51/068-kaleidoscope-mirror.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/068-kaleidoscope-mirror.jpg",
+      "notes": "A deep-brown room with a single brass kaleidoscope: inside its glass, jewel-coloured blobs and shards drift and rotate, mirrored six to twelve times into ever-changing mandalas that the viewer turns simply by moving the pointer, while the brass rim glints and the whole pattern slowly wheels on it",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/068-kaleidoscope-mirror.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-069-periodic-table-elegant",
+      "title": "The Elements — An Elegant Periodic Table",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "069-periodic-table-elegant.html": "templates/fable51/069-periodic-table-elegant.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/069-periodic-table-elegant.jpg",
+      "notes": "A museum-label take on the periodic table: 118 quietly coloured tiles in the classic silhouette on dark slate, where hovering any element lifts it and conjures a spinning Bohr atom with the correct number of electrons in a card tucked into the table's natural gap, and where a temperature slider m",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/069-periodic-table-elegant.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-070-ink-drop-diffusion",
+      "title": "Sumi — Ink Drops in Still Water",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "070-ink-drop-diffusion.html": "templates/fable51/070-ink-drop-diffusion.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/070-ink-drop-diffusion.jpg",
+      "notes": "A still surface of pale water that accepts each touch as a drop of ink: the blot blooms into tendrils driven by curl noise, overlapping colours mix like real pigment, and the whole pool turns imperceptibly so the marks soften and drift; switch to paper and the same ink bleeds into cream fibres wi",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/070-ink-drop-diffusion.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-071-atomic-age-retro-futurism",
+      "title": "Stellar Motor Lodge & Observatory — Tomorrow's Hospitality, Today",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "071-atomic-age-retro-futurism.html": "templates/fable51/071-atomic-age-retro-futurism.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/071-atomic-age-retro-futurism.jpg",
+      "notes": "A cream-and-charcoal landing page for an imaginary 1957 motel-with-a-telescope, built from googie architectural cues — an angled clip-path roof, a flickering neon vacancy sign, boomerang and starburst ornaments, an orbiting-electron atom, a spinning satellite and a launchable rocket — with italic",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/071-atomic-age-retro-futurism.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-072-wireframe-terrain-flight",
+      "title": "Vector Horizon — Endless Wireframe Terrain Flight",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "072-wireframe-terrain-flight.html": "templates/fable51/072-wireframe-terrain-flight.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/072-wireframe-terrain-flight.jpg",
+      "notes": "A meditative, arcade-tinged flight over a neon wireframe world that never ends: glowing ridgelines pour toward the viewer under a banded synthwave sun, the whole horizon banking as you steer, with fog swallowing the far grid and white speed streaks appearing when you push the throttle, all framed",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/072-wireframe-terrain-flight.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-073-candle-meditation",
+      "title": "Still Flame — A Candle Breathing Guide",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "073-candle-meditation.html": "templates/fable51/073-candle-meditation.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/073-candle-meditation.jpg",
+      "notes": "A hushed, warm digital candle whose layered, randomly flickering flame lights a dark room and gently expands and contracts to lead the viewer through 4-7-8, box or calm breathing, complete with a thin progress ring, whispering serif cues, slowly lengthening wax drips, and a blow-to-extinguish int",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/073-candle-meditation.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-074-transit-map-live",
+      "title": "Vellmar Metro — Live Network Map",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "074-transit-map-live.html": "templates/fable51/074-transit-map-live.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/074-transit-map-live.jpg",
+      "notes": "A polished, official-feeling schematic transit diagram for an imaginary city, rendered entirely in inline SVG with six colored 45°-geometry lines, interchange discs and tick stations, along which tiny trains glide and pause at every stop; hovering isolates a line, clicking a station opens a live ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/074-transit-map-live.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-075-market-data-art",
+      "title": "Aurum — Market Data as Abstract Art",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "075-market-data-art.html": "templates/fable51/075-market-data-art.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/075-market-data-art.jpg",
+      "notes": "A dark, luxurious dashboard-as-artwork in which a volatility-clustered random walk paints thin glowing candlesticks, a breathing mirrored order book, a live-recoloring sector treemap and a gliding ticker tape, while every simulated trade sends a faint mint or rose sonar ring rippling across the o",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/075-market-data-art.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-076-chladni-resonance",
+      "title": "Chladni Resonance — Sand on a Singing Plate",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "076-chladni-resonance.html": "templates/fable51/076-chladni-resonance.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/076-chladni-resonance.jpg",
+      "notes": "A dark, instrument-like laboratory page where a brushed-metal plate is dusted with fourteen thousand grains of simulated sand. As the user changes the vibrational modes or lets the frequency sweep, the grains flee the glowing antinodes and settle into ever-changing Chladni figures, while brass di",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/076-chladni-resonance.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-077-wooden-toy-blocks",
+      "title": "Wooden Alphabet Blocks — A Tumbling Toy",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "077-wooden-toy-blocks.html": "templates/fable51/077-wooden-toy-blocks.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/077-wooden-toy-blocks.jpg",
+      "notes": "A bright, warm nursery scene where hand-painted wooden alphabet cubes tumble, stack and topple on a wood desk under morning light. Users toss blocks around, spell words that rain down from above and shake the table to send everything wobbling, with chunky rounded controls that feel like toys them",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/077-wooden-toy-blocks.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-078-lighthouse-storm-night",
+      "title": "The Keeper's Light — A Lighthouse in a Night Storm",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "078-lighthouse-storm-night.html": "templates/fable51/078-lighthouse-storm-night.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/078-lighthouse-storm-night.jpg",
+      "notes": "A moody, cinematic seascape at midnight: rain lashes across the frame at a wind-driven angle, waves heave against black rocks, a sweeping cone of warm light rakes through cloud and rain from a red-and-white lighthouse, and lightning periodically whites out the scene with a thunderous shake. A sma",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/078-lighthouse-storm-night.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-079-recipe-editorial-card",
+      "title": "Saffron & Blood Orange Tart — An Editorial Recipe",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "079-recipe-editorial-card.html": "templates/fable51/079-recipe-editorial-card.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/079-recipe-editorial-card.jpg",
+      "notes": "A luxurious, print-inspired recipe spread on cream paper where a fully CSS-drawn saffron tart crowned with blood orange wheels anchors an elegant serif layout. Ingredients tick off with a growing orange strike, quantities rescale with pretty fractions, and a cook mode with ring timers turns the e",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/079-recipe-editorial-card.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-080-boids-murmuration",
+      "title": "Murmuration — Starlings at Dusk",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "080-boids-murmuration.html": "templates/fable51/080-boids-murmuration.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/080-boids-murmuration.jpg",
+      "notes": "A dusk-to-night sky above a silhouetted treeline and telegraph wires where thousands of tiny triangles behave as a single breathing organism, thickening into ink-black cores and thinning to smoke at the edges. The viewer's pointer becomes a hawk that tears holes in the flock, while a hushed glass",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/080-boids-murmuration.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-081-gothic-rose-window",
+      "title": "Rosace du Nord — A Gothic Rose Window",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "081-gothic-rose-window.html": "templates/fable51/081-gothic-rose-window.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/081-gothic-rose-window.jpg",
+      "notes": "A luminous, meditative stained-glass rose window whose jewel panes glow as an unseen sun crosses behind them, spilling blurred colour onto a stone floor while dust drifts through the light; every pane is a small story you can discover by hovering.\\n\\nTECHNIQUES:\\n- Inline SVG with <symbol>/<use> rot",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/081-gothic-rose-window.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-082-prism-light-dispersion",
+      "title": "Dispersion — An Interactive Prism",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "082-prism-light-dispersion.html": "templates/fable51/082-prism-light-dispersion.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/082-prism-light-dispersion.jpg",
+      "notes": "A dark, cinematic optics bench where a draggable lamp fires white light through a glowing glass prism that fans it into a physically traced spectrum on a screen, with lens flares, drifting caustics, a mirrored floor, and a hover readout that names each wavelength.\\n\\nTECHNIQUES:\\n- Canvas ray tracin",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/082-prism-light-dispersion.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-083-terminal-portfolio",
+      "title": "nova@portfolio — zsh",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "083-terminal-portfolio.html": "templates/fable51/083-terminal-portfolio.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/083-terminal-portfolio.jpg",
+      "notes": "A polished, glassy macOS-style terminal that doubles as a portfolio — you type commands to reveal a typed ASCII logo, animated skill bars, project cards, contact details, four colour themes and a Matrix easter egg, all inside a single self-contained page with a fake dock and a gradient desktop.\\n\\n",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/083-terminal-portfolio.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-084-cherry-blossom-drift",
+      "title": "Sakura Drift — petals, river, breeze",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "084-cherry-blossom-drift.html": "templates/fable51/084-cherry-blossom-drift.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/084-cherry-blossom-drift.jpg",
+      "notes": "A serene layered sakura landscape — indigo branches heavy with gradient blossoms, a pagoda in the mist, a sky warming from morning to gold — where hundreds of fluttering petals respond to your hand, land on a rippling river and drift away while a haiku writes itself in vertical script.\\n\\nTECHNIQUE",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/084-cherry-blossom-drift.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-085-tarot-arcana-flip",
+      "title": "The Major Arcana — a three-card spread",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "085-tarot-arcana-flip.html": "templates/fable51/085-tarot-arcana-flip.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/085-tarot-arcana-flip.jpg",
+      "notes": "A luxurious, candle-lit tarot table where twenty-two hand-drawn gold-line arcana fan out across burgundy velvet, fly into a past-present-future spread, and flip in 3D with a foil shimmer to reveal original, evocative readings — reversed cards included.\\n\\nTECHNIQUES:\\n- Layered CSS velvet: crossed r",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/085-tarot-arcana-flip.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-086-reaction-diffusion-skin",
+      "title": "Specimen 086 — Reaction-Diffusion Skin",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "086-reaction-diffusion-skin.html": "templates/fable51/086-reaction-diffusion-skin.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/086-reaction-diffusion-skin.jpg",
+      "notes": "A living specimen slide: a Gray-Scott reaction-diffusion field grows coral, leopard and fingerprint textures in real time inside a glass square set into a charcoal slide with an engraved brass label, surrounded by lab-monospace readouts. Preset cultures, a continuous f/k parameter pad, four stain",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/086-reaction-diffusion-skin.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-087-mid-century-modern-poster",
+      "title": "Three Journeys — Mid-Century Travel Poster Series",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "087-mid-century-modern-poster.html": "templates/fable51/087-mid-century-modern-poster.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/087-mid-century-modern-poster.jpg",
+      "notes": "A horizontal snap-scroll gallery of three hand-composed mid-century travel posters — a mustard Lisbon tram under a yolk sun, a vermilion Kyoto torii beneath a cream moon and drifting maples, and geometric Reykjavik mountains under swaying aurora ribbons — each built from flat geometric inline SVG",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/087-mid-century-modern-poster.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-088-snow-globe-shake",
+      "title": "Winter, Kept — An Interactive Snow Globe",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "088-snow-globe-shake.html": "templates/fable51/088-snow-globe-shake.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/088-snow-globe-shake.jpg",
+      "notes": "A glass snow globe on a walnut-and-gold music-box base in a dark teal room full of amber bokeh. Inside, a lit cottage, pines and a lamp post wait beneath canvas snow that rests on the ground until you shake the globe — by fast drag, button or device motion — whereupon a turbulent flurry erupts an",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/088-snow-globe-shake.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-089-mini-synth-keyboard",
+      "title": "MS-2 Duet — Mini Analog-Style Synthesizer",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "089-mini-synth-keyboard.html": "templates/fable51/089-mini-synth-keyboard.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/089-mini-synth-keyboard.jpg",
+      "notes": "A warm walnut-and-brushed-aluminium desktop synthesizer with screen-printed labels, knurled draggable knobs, rubber buttons and glowing LEDs, offering a two-octave playable keyboard, four oscillator shapes with detune and glide, an ADSR with a live envelope graph, a resonant low-pass with a compu",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/089-mini-synth-keyboard.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-090-bioluminescent-deep-sea",
+      "title": "Abyssal — Bioluminescent Deep Sea",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "090-bioluminescent-deep-sea.html": "templates/fable51/090-bioluminescent-deep-sea.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/090-bioluminescent-deep-sea.jpg",
+      "notes": "A silent, nearly black ocean trench rendered on canvas: translucent jellyfish built from additive radial gradients pulse upward trailing Verlet-chain tentacles, glowing plankton drift in a slow current and scatter brightly from the cursor, a faint blue light shaft sways from far above, and every ",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/090-bioluminescent-deep-sea.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-091-blueprint-schematic-draw",
+      "title": "Pavilion 07 — Self-Drawing Blueprint",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "091-blueprint-schematic-draw.html": "templates/fable51/091-blueprint-schematic-draw.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/091-blueprint-schematic-draw.jpg",
+      "notes": "A luminous cyanotype drawing sheet where a modernist reading pavilion sketches itself line by line: heavy walls first, then furniture, hatching and dimension arrows, then annotations that type themselves in. Three sheets (plan, elevations, section) can be switched with a full redraw, rooms respon",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/091-blueprint-schematic-draw.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-092-gradient-type-hero",
+      "title": "Grain & Ligature — Type Foundry",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "092-gradient-type-hero.html": "templates/fable51/092-gradient-type-hero.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/092-gradient-type-hero.jpg",
+      "notes": "A dark, sophisticated type-foundry hero where one enormous word glows with a peach-to-ice gradient that shifts with the cursor like light moving across a printed poster. The five letters drift softly, respond to hover with scale, tilt and a glyph tooltip, and the rest of the page reads like a pri",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/092-gradient-type-hero.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-093-pomodoro-zen-timer",
+      "title": "Stillwater — Focus Timer",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "093-pomodoro-zen-timer.html": "templates/fable51/093-pomodoro-zen-timer.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/093-pomodoro-zen-timer.jpg",
+      "notes": "A meditative Pomodoro timer whose whole colour temperature drifts as the session elapses, centred on a gradient progress ring with an orbiting gleam and ultra-thin tabular numerals. Focus, short-break and long-break modes are editable; the play/pause icon morphs; breaks breathe a soft halo; compl",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/093-pomodoro-zen-timer.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-094-pop-art-halftone",
+      "title": "DOT BOMB — Pop-Art Halftone Studio",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "094-pop-art-halftone.html": "templates/fable51/094-pop-art-halftone.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/094-pop-art-halftone.jpg",
+      "notes": "A loud, joyful halftone laboratory in the spirit of Lichtenstein and Warhol. A procedurally drawn portrait, shape composition or typed word is split into ink channels and re-screened as rotated dot lattices whose dot size carries tone, wrapped in heavy Sobel-derived comic outlines and topped with",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/094-pop-art-halftone.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-095-string-art-loom",
+      "title": "Tension — String Art Loom",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "095-string-art-loom.html": "templates/fable51/095-string-art-loom.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/095-string-art-loom.jpg",
+      "notes": "A meditative generative loom that recreates a portrait, orb or ring pattern out of thousands of straight threads stretched between nails on a hand-painted wooden board. The greedy weaver works visibly, thread by thread, with a live counter; visitors can change frame shape, nail count, thread colo",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/095-string-art-loom.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-096-thermal-vision-heatmap",
+      "title": "THERMA-1 — Thermal Vision Heatmap",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "096-thermal-vision-heatmap.html": "templates/fable51/096-thermal-vision-heatmap.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/096-thermal-vision-heatmap.jpg",
+      "notes": "A retro-industrial thermal-imager simulation: a rounded dark bezel frames a 16:9 sensor feed where the visitor's cursor warms a diffusing heat grid rendered through an iron false-colour palette, while ghostly warm figures pace behind the \\",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/096-thermal-vision-heatmap.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-097-planetarium-star-chart",
+      "title": "Planetarium — An Interactive Star Chart",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "097-planetarium-star-chart.html": "templates/fable51/097-planetarium-star-chart.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/097-planetarium-star-chart.jpg",
+      "notes": "A midnight-blue planetarium dome ringed in engraved brass, where nearly a hundred real stars and ten constellations wheel slowly with sidereal time over a soft Milky Way and dashed ecliptic; visitors scrub the hour, date and latitude, toggle figures and labels, and hover any bright star to read i",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/097-planetarium-star-chart.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-098-memphis-design-party",
+      "title": "TOTALLY SATURDAY — A Memphis Design Party",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "098-memphis-design-party.html": "templates/fable51/098-memphis-design-party.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/098-memphis-design-party.jpg",
+      "notes": "A Memphis Group party poster brought to life: sixteen spring-physics geometric shapes in pink, teal, yellow, lavender and black bounce and rearrange on hover and click over a terrazzo-speckled cream ground, beneath a chunky offset-shadowed \\",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/098-memphis-design-party.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-099-water-ripple-reflection",
+      "title": "Still Water — Moonlit Ripple Reflection",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "099-water-ripple-reflection.html": "templates/fable51/099-water-ripple-reflection.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/099-water-ripple-reflection.jpg",
+      "notes": "A serene interactive nocturne: a silver moon, star field, ridge and treeline are mirrored in a lake whose surface is a real two-buffer ripple simulation, so every click or drag sends rings that bend the reflection and set the moon's light path shimmering, while amber lanterns drift on the far sho",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/099-water-ripple-reflection.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    },
+    {
+      "id": "fable51-100-organic-wave-lab",
+      "title": "Organic Wave Lab — Compose Layered Waveforms",
+      "type": "template",
+      "framework": "html",
+      "tags": [],
+      "dependencies": {},
+      "files": {
+        "100-organic-wave-lab.html": "templates/fable51/100-organic-wave-lab.html"
+      },
+      "preview": "iframe",
+      "screenshotUrl": "templates/fable51/shots/100-organic-wave-lab.jpg",
+      "notes": "An expansive, gallery-quality wave composer: up to six gradient-filled organic waveforms flow across the entire viewport under screen, multiply or additive blending, styled by five presets from warm dunes to aurora and nebula; a frosted glass panel with reorderable layer chips and thin small-caps",
+      "sourceUrl": "https://github.com/sudo-prog/component-library/blob/main/templates/fable51/100-organic-wave-lab.html",
+      "createdAt": "2026-09-15T14:42:33+10:00",
+      "updatedAt": "2026-09-15T14:42:33+10:00"
+    }
+  ]
 }

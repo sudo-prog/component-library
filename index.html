@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Component Library · 150 Templates</title>
+<style>
+  :root {
+    --bg:#f7f6f2; --card:#ffffff; --line:#e6e1d6; --line-strong:#cfc6b4;
+    --tx:#211d17; --muted:#665e50; --dim:#9a917f;
+    --acc:#6d28d9; --acc2:#4338ca; --acc3:#0e7a5f;
+    --shadow:0 1px 2px rgba(30,20,50,.05), 0 8px 24px -12px rgba(30,20,50,.12);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg);
+         color: var(--tx); min-height: 100vh; line-height: 1.5; }
+  body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background:
+      radial-gradient(ellipse 80% 50% at 10% -10%, rgba(109,40,217,.10), transparent 50%),
+      radial-gradient(ellipse 60% 40% at 90% 0%, rgba(67,56,202,.08), transparent 45%),
+      radial-gradient(ellipse 50% 30% at 50% 100%, rgba(14,122,95,.08), transparent 40%); }
+  .wrap { position: relative; z-index: 1; max-width: 1000px; margin: 0 auto; padding: 48px 20px 80px; }
+  header { margin-bottom: 36px; }
+  .eyebrow { font-size: 11px; letter-spacing: .28em; text-transform: uppercase; color: var(--acc);
+             margin-bottom: 12px; font-weight: 600; }
+  h1 { font-size: clamp(28px, 5vw, 42px); font-weight: 800; letter-spacing: -.03em;
+       line-height: 1.12; margin-bottom: 12px; }
+  h1 span { background: linear-gradient(120deg, #7c3aed, #4f46e5, #0d9488);
+            -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { color: var(--muted); font-size: 16px; max-width: 58ch; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 28px 0 8px;
+             position: sticky; top: 0; z-index: 10; padding: 14px 0;
+             background: linear-gradient(180deg, rgba(247,246,242,.96) 65%, rgba(247,246,242,0));
+             backdrop-filter: blur(8px); }
+  .search { flex: 1; min-width: 220px; position: relative; }
+  .search input { width: 100%; background: var(--card); border: 1px solid var(--line-strong);
+    color: var(--tx); border-radius: 10px; padding: 12px 14px 12px 40px; font-size: 14px;
+    outline: none; transition: border-color .2s, box-shadow .2s; }
+  .search input::placeholder { color: var(--dim); }
+  .search input:focus { border-color: rgba(109,40,217,.5); box-shadow: 0 0 0 3px rgba(109,40,217,.12); }
+  .search svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%);
+               width: 16px; height: 16px; color: var(--dim); pointer-events: none; }
+  .filters { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .filter-btn { background: var(--card); border: 1px solid var(--line-strong); color: var(--tx);
+    border-radius: 9px; padding: 7px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
+    transition: background .15s, border-color .15s, color .15s; font-family: inherit; }
+  .filter-btn.active { background: linear-gradient(135deg, #7c3aed, #4f46e5); color: #fff; border-color: transparent; }
+  .filter-btn:hover:not(.active) { border-color: #a89f8b; background: #fbfaf7; }
+  .count { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim);
+           white-space: nowrap; font-variant-numeric: tabular-nums; margin-left: 10px; }
+  .count b { color: var(--acc); font-weight: 600; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 8px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+          overflow: hidden; box-shadow: var(--shadow); transition: border-color .2s, box-shadow .2s, transform .15s; }
+  .card.hidden { display: none !important; }
+  .card:hover { border-color: #c9c0ae; transform: translateY(-1px); box-shadow: 0 2px 6px rgba(30,20,50,.06), 0 16px 34px -16px rgba(30,20,50,.20); }
+  .thumb { display: block; position: relative; overflow: hidden; }
+  .thumb img { display: block; width: 100%; height: auto; transition: transform .25s ease; background: #111; }
+  .card:hover .thumb img { transform: scale(1.015); }
+  .type-tag { position: absolute; top: 10px; left: 10px; font-family: ui-monospace,"SF Mono",Menlo,monospace;
+    font-size: 11px; background: rgba(109,40,217,.10); color: #5b21b6; border: 1px solid rgba(109,40,217,.22);
+    border-radius: 6px; padding: 4px 8px; z-index: 2; }
+  .card-top { padding: 16px 16px 12px; display: flex; flex-direction: column; gap: 10px; }
+  .title { font-size: 16px; font-weight: 650; letter-spacing: -.02em; line-height: 1.25; margin: 0; }
+  .title a { color: inherit; text-decoration: none; }
+  .title a:hover { color: var(--acc); }
+  .desc { font-size: 13px; color: var(--muted); margin: 0; line-height: 1.5; display: -webkit-box;
+          -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .actions { margin-top: 10px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    padding: 9px 14px; border-radius: 9px; font-size: 12px; font-weight: 600;
+    letter-spacing: .04em; text-transform: uppercase; text-decoration: none;
+    border: 1px solid transparent; cursor: pointer; white-space: nowrap; font-family: inherit; }
+  .btn:active { transform: scale(.97); }
+  .btn-open { background: linear-gradient(135deg, rgba(124,58,237,.14), rgba(79,70,229,.12));
+              color: #5b21b6; border-color: rgba(124,58,237,.35); width: 100%; }
+  .btn-open:hover { background: linear-gradient(135deg, #7c3aed, #4f46e5); color: #fff;
+                    box-shadow: 0 6px 16px -6px rgba(124,58,237,.5); }
+  .badge { font-family: ui-monospace,"SF Mono",Menlo,monospace; font-size: 11px; letter-spacing: .06em;
+    color: #5b21b6; background: rgba(109,40,217,.10); border: 1px solid rgba(109,40,217,.22);
+    border-radius: 6px; padding: 3px 8px; align-self: flex-start; }
+  .empty { text-align: center; padding: 60px 20px; color: var(--muted);
+           border: 1px dashed var(--line-strong); border-radius: 14px;
+           background: rgba(255,255,255,.6); display: none; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line-strong);
+           font-size: 12px; color: var(--dim); display: flex; justify-content: space-between;
+           flex-wrap: wrap; gap: 8px; }
+  @media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (min-width: 1024px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Component Library</div>
+    <h1>Templates <span>Browse all</span></h1>
+    <p class="lede">Self-contained HTML templates — 50 gallery sites and 100 Fable 5.1 studies — openable in a new tab directly from the repo.</p>
+  </header>
+
+  <div class="toolbar">
+    <div class="search" role="search" aria-label="Search templates">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input type="search" id="q" placeholder="Search by title, number or description…" autocomplete="off" spellcheck="false" aria-label="Filter templates by title, number or description">
+    </div>
+    <div class="filters" role="group" aria-label="Collection filter">
+      <button class="filter-btn active" data-col="all">All</button>
+      <button class="filter-btn" data-col="gallery">Gallery</button>
+      <button class="filter-btn" data-col="fable51">Fable 5.1</button>
+    </div>
+    <div class="count" id="count"><b id="count-val">150</b> templates</div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">No matching templates.</div>
+</div>
+
+<script id="data" type="application/json">[
+  {
+    "id": "gallery-aeropost",
+    "title": "Ligne Australe",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/aeropost.jpg",
+    "html": "templates/gallery/aeropost/index.html",
+    "blurb": "Ligne Australe",
+    "num": ""
+  },
+  {
+    "id": "gallery-afterhours",
+    "title": "After Hours",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/afterhours.jpg",
+    "html": "templates/gallery/afterhours/index.html",
+    "blurb": "After Hours",
+    "num": ""
+  },
+  {
+    "id": "gallery-apiary",
+    "title": "Tenth Floor Apiary",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/apiary.jpg",
+    "html": "templates/gallery/apiary/index.html",
+    "blurb": "Tenth Floor Apiary",
+    "num": ""
+  },
+  {
+    "id": "gallery-arcanum",
+    "title": "Arcanum",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/arcanum.jpg",
+    "html": "templates/gallery/arcanum/index.html",
+    "blurb": "Arcanum",
+    "num": ""
+  },
+  {
+    "id": "gallery-attractor",
+    "title": "Attractor",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/attractor.jpg",
+    "html": "templates/gallery/attractor/index.html",
+    "blurb": "Attractor",
+    "num": ""
+  },
+  {
+    "id": "gallery-benthica",
+    "title": "Benthica",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/benthica.jpg",
+    "html": "templates/gallery/benthica/index.html",
+    "blurb": "Benthica",
+    "num": ""
+  },
+  {
+    "id": "gallery-betonbrut",
+    "title": "Béton Brut",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/betonbrut.jpg",
+    "html": "templates/gallery/betonbrut/index.html",
+    "blurb": "Béton Brut",
+    "num": ""
+  },
+  {
+    "id": "gallery-caldera",
+    "title": "Caldera 2027",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/caldera.jpg",
+    "html": "templates/gallery/caldera/index.html",
+    "blurb": "Caldera 2027",
+    "num": ""
+  },
+  {
+    "id": "gallery-chashitsu",
+    "title": "Seifū-an",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/chashitsu.jpg",
+    "html": "templates/gallery/chashitsu/index.html",
+    "blurb": "Seifū-an",
+    "num": ""
+  },
+  {
+    "id": "gallery-cinnabar",
+    "title": "Cinnabar & Smalt",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/cinnabar.jpg",
+    "html": "templates/gallery/cinnabar/index.html",
+    "blurb": "Cinnabar & Smalt",
+    "num": ""
+  },
+  {
+    "id": "gallery-coldcase",
+    "title": "Coldcase",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/coldcase.jpg",
+    "html": "templates/gallery/coldcase/index.html",
+    "blurb": "Coldcase",
+    "num": ""
+  },
+  {
+    "id": "gallery-ephemeris",
+    "title": "Ephemeris",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/ephemeris.jpg",
+    "html": "templates/gallery/ephemeris/index.html",
+    "blurb": "Ephemeris",
+    "num": ""
+  },
+  {
+    "id": "gallery-escapement",
+    "title": "Escapement",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/escapement.jpg",
+    "html": "templates/gallery/escapement/index.html",
+    "blurb": "Escapement",
+    "num": ""
+  },
+  {
+    "id": "gallery-facet",
+    "title": "Facet",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/facet.jpg",
+    "html": "templates/gallery/facet/index.html",
+    "blurb": "Facet",
+    "num": ""
+  },
+  {
+    "id": "gallery-forge",
+    "title": "Blackwater Forge",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/forge.jpg",
+    "html": "templates/gallery/forge/index.html",
+    "blurb": "Blackwater Forge",
+    "num": ""
+  },
+  {
+    "id": "gallery-fresnel",
+    "title": "Station Fresnel",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/fresnel.jpg",
+    "html": "templates/gallery/fresnel/index.html",
+    "blurb": "Station Fresnel",
+    "num": ""
+  },
+  {
+    "id": "gallery-glasshouse",
+    "title": "The Wintergarden",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/glasshouse.jpg",
+    "html": "templates/gallery/glasshouse/index.html",
+    "blurb": "The Wintergarden",
+    "num": ""
+  },
+  {
+    "id": "gallery-glyphaus",
+    "title": "Glyphaus",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/glyphaus.jpg",
+    "html": "templates/gallery/glyphaus/index.html",
+    "blurb": "Glyphaus",
+    "num": ""
+  },
+  {
+    "id": "gallery-grafik",
+    "title": "Grafik",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/grafik.jpg",
+    "html": "templates/gallery/grafik/index.html",
+    "blurb": "Grafik",
+    "num": ""
+  },
+  {
+    "id": "gallery-halide",
+    "title": "Halide Process Lab",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/halide.jpg",
+    "html": "templates/gallery/halide/index.html",
+    "blurb": "Halide Process Lab",
+    "num": ""
+  },
+  {
+    "id": "gallery-hanabi",
+    "title": "Hanabi",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/hanabi.jpg",
+    "html": "templates/gallery/hanabi/index.html",
+    "blurb": "Hanabi",
+    "num": ""
+  },
+  {
+    "id": "gallery-helioscope",
+    "title": "Helioscope",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/helioscope.jpg",
+    "html": "templates/gallery/helioscope/index.html",
+    "blurb": "Helioscope",
+    "num": ""
+  },
+  {
+    "id": "gallery-hyperchrome",
+    "title": "Hyperchrome",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/hyperchrome.jpg",
+    "html": "templates/gallery/hyperchrome/index.html",
+    "blurb": "Hyperchrome",
+    "num": ""
+  },
+  {
+    "id": "gallery-isohel",
+    "title": "Isohel",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/isohel.jpg",
+    "html": "templates/gallery/isohel/index.html",
+    "blurb": "Isohel",
+    "num": ""
+  },
+  {
+    "id": "gallery-jacquard",
+    "title": "Jacquard & Daughters",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/jacquard.jpg",
+    "html": "templates/gallery/jacquard/index.html",
+    "blurb": "Jacquard & Daughters",
+    "num": ""
+  },
+  {
+    "id": "gallery-kessler",
+    "title": "Kessler Watch",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/kessler.jpg",
+    "html": "templates/gallery/kessler/index.html",
+    "blurb": "Kessler Watch",
+    "num": ""
+  },
+  {
+    "id": "gallery-kiln",
+    "title": "Kiln",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/kiln.jpg",
+    "html": "templates/gallery/kiln/index.html",
+    "blurb": "Kiln",
+    "num": ""
+  },
+  {
+    "id": "gallery-kinetik",
+    "title": "Kinetik",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/kinetik.jpg",
+    "html": "templates/gallery/kinetik/index.html",
+    "blurb": "Kinetik",
+    "num": ""
+  },
+  {
+    "id": "gallery-legerdemain",
+    "title": "Legerdemain",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/legerdemain.jpg",
+    "html": "templates/gallery/legerdemain/index.html",
+    "blurb": "Legerdemain",
+    "num": ""
+  },
+  {
+    "id": "gallery-lido",
+    "title": "Lido Solare",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/lido.jpg",
+    "html": "templates/gallery/lido/index.html",
+    "blurb": "Lido Solare",
+    "num": ""
+  },
+  {
+    "id": "gallery-luthier",
+    "title": "Officina Serafin",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/luthier.jpg",
+    "html": "templates/gallery/luthier/index.html",
+    "blurb": "Officina Serafin",
+    "num": ""
+  },
+  {
+    "id": "gallery-millefeuille",
+    "title": "Maison Mille-Feuille",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/millefeuille.jpg",
+    "html": "templates/gallery/millefeuille/index.html",
+    "blurb": "Maison Mille-Feuille",
+    "num": ""
+  },
+  {
+    "id": "gallery-mothmoon",
+    "title": "The Moth Who Mapped the Moon",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/mothmoon.jpg",
+    "html": "templates/gallery/mothmoon/index.html",
+    "blurb": "The Moth Who Mapped the Moon",
+    "num": ""
+  },
+  {
+    "id": "gallery-mycelia",
+    "title": "Mycelia",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/mycelia.jpg",
+    "html": "templates/gallery/mycelia/index.html",
+    "blurb": "Mycelia",
+    "num": ""
+  },
+  {
+    "id": "gallery-nightdrive",
+    "title": "Nightdrive Records",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/nightdrive.jpg",
+    "html": "templates/gallery/nightdrive/index.html",
+    "blurb": "Nightdrive Records",
+    "num": ""
+  },
+  {
+    "id": "gallery-nightmarket",
+    "title": "Gōng Sì Night Market",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/nightmarket.jpg",
+    "html": "templates/gallery/nightmarket/index.html",
+    "blurb": "Gōng Sì Night Market",
+    "num": ""
+  },
+  {
+    "id": "gallery-nimbus",
+    "title": "Nimbus",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/nimbus.jpg",
+    "html": "templates/gallery/nimbus/index.html",
+    "blurb": "Nimbus",
+    "num": ""
+  },
+  {
+    "id": "gallery-nordlys",
+    "title": "Nordlys",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/nordlys.jpg",
+    "html": "templates/gallery/nordlys/index.html",
+    "blurb": "Nordlys",
+    "num": ""
+  },
+  {
+    "id": "gallery-ochre",
+    "title": "Ochre",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/ochre.jpg",
+    "html": "templates/gallery/ochre/index.html",
+    "blurb": "Ochre",
+    "num": ""
+  },
+  {
+    "id": "gallery-orikata",
+    "title": "Orikata",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/orikata.jpg",
+    "html": "templates/gallery/orikata/index.html",
+    "blurb": "Orikata",
+    "num": ""
+  },
+  {
+    "id": "gallery-palimpsest",
+    "title": "Palimpsest Lab",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/palimpsest.jpg",
+    "html": "templates/gallery/palimpsest/index.html",
+    "blurb": "Palimpsest Lab",
+    "num": ""
+  },
+  {
+    "id": "gallery-pulpzine",
+    "title": "Pulp #7 — Night Shift",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/pulpzine.jpg",
+    "html": "templates/gallery/pulpzine/index.html",
+    "blurb": "Pulp #7 — Night Shift",
+    "num": ""
+  },
+  {
+    "id": "gallery-quarterworld",
+    "title": "Quarterworld",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/quarterworld.jpg",
+    "html": "templates/gallery/quarterworld/index.html",
+    "blurb": "Quarterworld",
+    "num": ""
+  },
+  {
+    "id": "gallery-qubit",
+    "title": "Qubit",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/qubit.jpg",
+    "html": "templates/gallery/qubit/index.html",
+    "blurb": "Qubit",
+    "num": ""
+  },
+  {
+    "id": "gallery-shortwave",
+    "title": "Shortwave",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/shortwave.jpg",
+    "html": "templates/gallery/shortwave/index.html",
+    "blurb": "Shortwave",
+    "num": ""
+  },
+  {
+    "id": "gallery-sillage",
+    "title": "Maison Sillage",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/sillage.jpg",
+    "html": "templates/gallery/sillage/index.html",
+    "blurb": "Maison Sillage",
+    "num": ""
+  },
+  {
+    "id": "gallery-temblor",
+    "title": "Temblor",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/temblor.jpg",
+    "html": "templates/gallery/temblor/index.html",
+    "blurb": "Temblor",
+    "num": ""
+  },
+  {
+    "id": "gallery-velodrome",
+    "title": "Velodromo d’Inverno",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/velodrome.jpg",
+    "html": "templates/gallery/velodrome/index.html",
+    "blurb": "Velodromo d’Inverno",
+    "num": ""
+  },
+  {
+    "id": "gallery-vitrail",
+    "title": "Atelier Vitrail",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/vitrail.jpg",
+    "html": "templates/gallery/vitrail/index.html",
+    "blurb": "Atelier Vitrail",
+    "num": ""
+  },
+  {
+    "id": "gallery-windborne",
+    "title": "Windborne",
+    "type": "gallery",
+    "thumb": "templates/gallery/shots/windborne.jpg",
+    "html": "templates/gallery/windborne/index.html",
+    "blurb": "Windborne",
+    "num": ""
+  },
+  {
+    "id": "fable51-001-aurora-glass",
+    "title": "Lumen — Ambient Light OS",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/001-aurora-glass.jpg",
+    "html": "templates/fable51/001-aurora-glass.html",
+    "blurb": "A quiet, luxurious glassmorphism hero where slow, hue-shifting aurora ribbons drift behind frosted panels that lean gently with the cursor. The composition relies on generous whitespace, a single shimmering word in the headline, and a small cast of accent colours to feel premium rather than busy,",
+    "num": "001"
+  },
+  {
+    "id": "fable51-002-brutalist-manifesto",
+    "title": "HONEST DESIGN — A Manifesto in Nine Parts",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/002-brutalist-manifesto.jpg",
+    "html": "templates/fable51/002-brutalist-manifesto.html",
+    "blurb": "A loud, honest, paper-and-ink manifesto page where every box admits it is a box. Massive compressed uppercase type, raw monospace copy, 4px black rules and hard offset shadows are punctuated by only two accent colours, and the deliberately broken grid, spinning asterisk and distressed red stamp g",
+    "num": "002"
+  },
+  {
+    "id": "fable51-003-neumorphic-audio-console",
+    "title": "Softdesk 4 — Neumorphic Audio Console",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/003-neumorphic-audio-console.jpg",
+    "html": "templates/fable51/003-neumorphic-audio-console.html",
+    "blurb": "A calm, tactile mixing desk carved from a single sheet of warm grey, where every knob, fader, switch and button reads as either extruded or pressed into the surface purely through paired light and dark shadows. The controls are genuinely operable and their state feeds a living signal engine so th",
+    "num": "003"
+  },
+  {
+    "id": "fable51-004-neon-cyberpunk-terminal",
+    "title": "KESTREL//OS — Boot Terminal",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/004-neon-cyberpunk-terminal.jpg",
+    "html": "templates/fable51/004-neon-cyberpunk-terminal.html",
+    "blurb": "A theatrical, fully offline hacker-terminal experience: a CRT-textured black screen where a fictional OS boots itself with typewriter checks and progress bars before handing control to an interactive prompt, while the header glitches with magenta and cyan fringing, a wireframe icosahedron turns i",
+    "num": "004"
+  },
+  {
+    "id": "fable51-005-liquid-metal-blob",
+    "title": "MERCURY — Liquid Metal Study",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/005-liquid-metal-blob.jpg",
+    "html": "templates/fable51/005-liquid-metal-blob.html",
+    "blurb": "A meditative, full-screen study in fake physically based shading: pools of quicksilver glide across dark charcoal, fusing and splitting along a metaball threshold while a painted horizon slides across their skins, complete with a razor-bright horizon line, cool rim light and a hard specular glint",
+    "num": "005"
+  },
+  {
+    "id": "fable51-006-particle-constellation",
+    "title": "Constellation — An Interactive Particle Field",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/006-particle-constellation.jpg",
+    "html": "templates/fable51/006-particle-constellation.html",
+    "blurb": "A meditative full-screen constellation simulator on a navy void, where hundreds of twinkling particles drift on a slow current, weave periwinkle threads with their neighbours, lean toward or away from the cursor, and scatter in glowing rings when clicked — framed by a thin serif title, a monospac",
+    "num": "006"
+  },
+  {
+    "id": "fable51-007-editorial-magazine-spread",
+    "title": "The Quiet Architecture of Fog — Issue 14 · Margin",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/007-editorial-magazine-spread.jpg",
+    "html": "templates/fable51/007-editorial-magazine-spread.html",
+    "blurb": "A cream-paper editorial feature with a towering black serif headline, an italic standfirst, a drop-capped essay flowing through one to three hairline-ruled columns, two column-spanning italic pull quotes, three abstract slate-and-bone \\",
+    "num": "007"
+  },
+  {
+    "id": "fable51-008-minimal-luxury-watch",
+    "title": "Halden — Meridian 38 · Automatic",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/008-minimal-luxury-watch.jpg",
+    "html": "templates/fable51/008-minimal-luxury-watch.html",
+    "blurb": "An ultra-minimal, near-black luxury product page built around a large, genuinely functional analog watch — brushed conic-gradient steel bezel, leather straps with stitch lines, a Roman-numeral dial with a sweeping gold seconds hand, glass reflection and live date — beside a quiet column of tracke",
+    "num": "008"
+  },
+  {
+    "id": "fable51-009-morphing-gradient-mesh",
+    "title": "Breathe — A Living Gradient Mesh",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/009-morphing-gradient-mesh.jpg",
+    "html": "templates/fable51/009-morphing-gradient-mesh.html",
+    "blurb": "A full-screen, ever-shifting mesh of five heavily blurred, screen-blended colour blobs drifting on slow eased orbits beneath a flickering canvas grain and a soft vignette, with a giant italic serif word crossfading every few seconds through a sequence of breathing prompts, a three-palette switche",
+    "num": "009"
+  },
+  {
+    "id": "fable51-010-paper-cut-layers",
+    "title": "Valley of Paper — A Layered Paper-Cut Dusk",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/010-paper-cut-layers.jpg",
+    "html": "templates/fable51/010-paper-cut-layers.html",
+    "blurb": "A storybook paper-cut valley — eight stacked SVG sheets of mountains, hills, pines, a cabin and a deer, each with a soft cut-card shadow — beneath a paper sun, a rising crescent moon, and slow drifting paper clouds, where the pointer or device tilt shifts the layers at different depths and a grad",
+    "num": "010"
+  },
+  {
+    "id": "fable51-011-retro-crt-arcade",
+    "title": "NEON DRIFT — Attract Mode",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/011-retro-crt-arcade.jpg",
+    "html": "templates/fable51/011-retro-crt-arcade.html",
+    "blurb": "A love letter to arcade cabinets: a chunky charcoal bezel frames a glowing green phosphor screen dressed with scanlines, aperture grille, vignette, roll bar and glass sheen, presenting a pixel logo, a keyboard-navigable menu, a cycling hi-score table, a blinking INSERT COIN, and a genuinely playa",
+    "num": "011"
+  },
+  {
+    "id": "fable51-012-orbital-solar-system",
+    "title": "Orbit — A CSS 3D Solar System",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/012-orbital-solar-system.jpg",
+    "html": "templates/fable51/012-orbital-solar-system.html",
+    "blurb": "A tranquil, planetarium-like solar system in which eight CSS-textured planets and Earth's moon circle a glowing corona-wrapped Sun on tilted 3D rings at their true relative speeds, seen from a draggable camera against a generated starfield, with a frosted-glass info card of real planetary facts o",
+    "num": "012"
+  },
+  {
+    "id": "fable51-013-flow-field-ink",
+    "title": "Sumi Field — Generative Flow-Field Ink",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/013-flow-field-ink.jpg",
+    "html": "templates/fable51/013-flow-field-ink.html",
+    "blurb": "A minimal ink-painting studio where seeded simplex noise guides thousands of tapering, dry-brush strokes across generated rice paper in three tonal passes, watched over by a vertical red seal bearing the seed number, with palette, turbulence, live particle flow, and PNG export controls in a quiet",
+    "num": "013"
+  },
+  {
+    "id": "fable51-014-kinetic-typography-poem",
+    "title": "Nocturne for the Sea — a kinetic poem",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/014-kinetic-typography-poem.jpg",
+    "html": "templates/fable51/014-kinetic-typography-poem.html",
+    "blurb": "A quiet nocturne in nine full-screen movements where each stanza of an original sea poem arrives through a different kinetic gesture — rising letters, sliding words, stretching tracking, 3D hinging, liquid fill, blur-surfacing, scatter-and-converge, sine-wave tide, and a final settling — under a ",
+    "num": "014"
+  },
+  {
+    "id": "fable51-015-isometric-city",
+    "title": "Little Meridian — An Isometric City Block",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/015-isometric-city.jpg",
+    "html": "templates/fable51/015-isometric-city.html",
+    "blurb": "A charming, pastel isometric city block built from CSS cuboids, where windows randomly flicker warm at night, long shadows swing with a simulated sun, glowing cars circle the streets, a pink neon sign bobs above a food hall, and any building springs up on hover to introduce itself, with pause, ra",
+    "num": "015"
+  },
+  {
+    "id": "fable51-016-fluid-smoke-touch",
+    "title": "Ether — Fluid Smoke Canvas",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/016-fluid-smoke-touch.jpg",
+    "html": "templates/fable51/016-fluid-smoke-touch.html",
+    "blurb": "Ether is a dark, meditative full-screen canvas where the viewer paints with light: every drag pours slowly cycling neon dye into an incompressible fluid that curls, folds, and fades, while two invisible currents keep the void gently stirring. A restrained serif title and a frosted glass control c",
+    "num": "016"
+  },
+  {
+    "id": "fable51-017-data-art-heartbeat",
+    "title": "Pulse — A Portrait of One Heartbeat",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/017-data-art-heartbeat.jpg",
+    "html": "templates/fable51/017-data-art-heartbeat.html",
+    "blurb": "Pulse is a quiet monitoring room rendered as art — a live ECG pen writes across glowing graph paper while a ring gauge, a breathing orb, and a day-long heart-rate landscape fill in the rest of a body's story; a three-way mode switch shifts the entire dashboard between the mint calm of rest, the c",
+    "num": "017"
+  },
+  {
+    "id": "fable51-018-bauhaus-composer",
+    "title": "Komposition — Bauhaus Poster Composer",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/018-bauhaus-composer.jpg",
+    "html": "templates/fable51/018-bauhaus-composer.html",
+    "blurb": "Komposition is a small design studio in a page: a strict grid, three primaries, five primitive shapes, and a seeded algorithm that arranges them into a fresh Bauhaus poster on demand, presented as a real sheet of textured paper beside a bold typographic manifesto column with wipe-fill buttons and",
+    "num": "018"
+  },
+  {
+    "id": "fable51-019-zen-garden-sand",
+    "title": "Karesansui — A Garden of Raked Sand",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/019-zen-garden-sand.jpg",
+    "html": "templates/fable51/019-zen-garden-sand.html",
+    "blurb": "Karesansui turns the browser into a tray of warm, finely grained sand where the visitor's gestures become embossed rake grooves that flow around three dark stones, while the shadow of an unseen branch crosses the garden so slowly that time itself seems to be part of the composition; minimal serif",
+    "num": "019"
+  },
+  {
+    "id": "fable51-020-glitch-art-portrait",
+    "title": "Signal Loss — Generative Glitch Portrait",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/020-glitch-art-portrait.jpg",
+    "html": "templates/fable51/020-glitch-art-portrait.html",
+    "blurb": "Signal Loss hangs a procedurally painted portrait — nothing but ellipses, gradients, and grain — inside a corrupted transmission that tears it into shifted slices, split color channels, misplaced macroblocks, smeared ghosts of previous frames, and sudden inversions, all arriving in unpredictable ",
+    "num": "020"
+  },
+  {
+    "id": "fable51-021-holographic-card-gallery",
+    "title": "Aurelian Codex — Holographic Card Gallery",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/021-holographic-card-gallery.jpg",
+    "html": "templates/fable51/021-holographic-card-gallery.html",
+    "blurb": "A dark, jewel-box gallery of six fantasy trading cards that behave like real holographic foil: they tilt toward the pointer in 3D, a rainbow foil sheet and glitter pattern slide across the artwork as the angle changes, a specular highlight follows the fingertip, and the gilded frame glints. Click",
+    "num": "021"
+  },
+  {
+    "id": "fable51-022-scroll-storytelling-ocean",
+    "title": "Descent — From the Sunlit Surface to the Challenger Deep",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/022-scroll-storytelling-ocean.jpg",
+    "html": "templates/fable51/022-scroll-storytelling-ocean.html",
+    "blurb": "A vertical descent through the ocean's five pelagic zones, told through a fixed world that darkens as you scroll: turquoise becomes indigo becomes black, light rays dissolve, a depth meter and instruments count metres, pressure and temperature, and silhouetted sea life drifts past at parallax dep",
+    "num": "022"
+  },
+  {
+    "id": "fable51-023-weather-dashboard-elegant",
+    "title": "Port Ellery — Weather",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/023-weather-dashboard-elegant.jpg",
+    "html": "templates/fable51/023-weather-dashboard-elegant.html",
+    "blurb": "A calm, editorial weather dashboard whose entire mood—background wash, accent colour, card tint—changes with the selected condition, anchored by a large hand-drawn animated weather icon and a serif temperature. Supporting instruments (smooth hourly curve, seven-day strip, wind compass, radial com",
+    "num": "023"
+  },
+  {
+    "id": "fable51-024-voronoi-stained-glass",
+    "title": "Rose of Cells — A Voronoi Stained-Glass Window",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/024-voronoi-stained-glass.jpg",
+    "html": "templates/fable51/024-voronoi-stained-glass.html",
+    "blurb": "A generative gothic lancet window whose panes are Voronoi cells filled with jewel-toned glass, each pane shaded to look thicker at the edges and streaked like hand-rolled glass, all bound by heavy lead lines and framed by a pointed arch. A slow sheet of light sweeps across the panes, coloured lig",
+    "num": "024"
+  },
+  {
+    "id": "fable51-025-typewriter-noir",
+    "title": "The Castellane Photograph — A Noir Vignette",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/025-typewriter-noir.jpg",
+    "html": "templates/fable51/025-typewriter-noir.html",
+    "blurb": "A black-and-white detective's office at two in the morning—rain on the window, blinds throwing amber bars across the desk, a cigarette smoking itself in the ashtray—where a short branching noir story types itself onto a sheet of paper with the uneven rhythm of a real machine, including sticky key",
+    "num": "025"
+  },
+  {
+    "id": "fable51-026-swiss-grid-poster",
+    "title": "Form Follows — Lecture Series 2026 · Swiss Grid Poster",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/026-swiss-grid-poster.jpg",
+    "html": "templates/fable51/026-swiss-grid-poster.html",
+    "blurb": "A precise, high-contrast typographic poster where a single red accent, an enormous numeral and overlapping translucent plates create depth without decoration; the page doubles as a teaching artifact by exposing its own grid and re-composing itself on demand.\\n\\nTECHNIQUES:\\n- 12-column × 24-row CSS ",
+    "num": "026"
+  },
+  {
+    "id": "fable51-027-lava-lamp-css",
+    "title": "Groovy Glow — Three CSS Lava Lamps",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/027-lava-lamp-css.jpg",
+    "html": "templates/fable51/027-lava-lamp-css.html",
+    "blurb": "A cozy, nostalgic diorama where three brass-capped lava lamps glow against period wallpaper, their wax blobs merging and dividing through a pure CSS/SVG goo effect while soft light pools on the floor and the groovy gradient title hovers above.\\n\\nTECHNIQUES:\\n- SVG goo filter (feGaussianBlur + feCol",
+    "num": "027"
+  },
+  {
+    "id": "fable51-028-generative-mandala",
+    "title": "Kaleido — Symmetric Mandala Studio",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/028-generative-mandala.jpg",
+    "html": "templates/fable51/028-generative-mandala.html",
+    "blurb": "A meditative digital drawing instrument where every gesture blossoms into a glowing radial pattern on a charcoal void, with a glassy pill toolbar and an autonomous mode that grows intricate multi-ring mandalas from noise.\\n\\nTECHNIQUES:\\n- 2D canvas with per-copy setTransform for rotation and mirror",
+    "num": "028"
+  },
+  {
+    "id": "fable51-029-space-warp-tunnel",
+    "title": "Jumpgate — Hyperspace Warp Tunnel",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/029-space-warp-tunnel.jpg",
+    "html": "templates/fable51/029-space-warp-tunnel.html",
+    "blurb": "A dark, high-contrast science-fiction jump sequence where star streaks stretch, a glowing wireframe tunnel rushes past and the horizon blooms white as the pilot holds the throttle, framed by a restrained monospace flight HUD.\\n\\nTECHNIQUES:\\n- Pseudo-3D perspective projection of a star field with pe",
+    "num": "029"
+  },
+  {
+    "id": "fable51-030-ukiyo-e-great-wave",
+    "title": "Nami no Yume — An Animated Ukiyo-e Seascape",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/030-ukiyo-e-great-wave.jpg",
+    "html": "templates/fable51/030-ukiyo-e-great-wave.html",
+    "blurb": "A living woodblock print in which Prussian-blue swells with clawed cream foam roll beneath a pale mountain and drifting boats, complete with paper grain, a vermilion seal and vertical calligraphy, and a hover effect that lets the carved colour blocks slip out of register.\\n\\nTECHNIQUES:\\n- Inline SV",
+    "num": "030"
+  },
+  {
+    "id": "fable51-031-monochrome-portfolio",
+    "title": "Ines Varga — Art Director",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/031-monochrome-portfolio.jpg",
+    "html": "templates/fable51/031-monochrome-portfolio.html",
+    "blurb": "A severe, gallery-grade black-and-white portfolio that relies on typography, hairlines and a single warm grey to carry the entire visual identity, then layers in quiet, precise motion — a name that misregisters on hover, a cursor that becomes a \\",
+    "num": "031"
+  },
+  {
+    "id": "fable51-032-synth-wave-visualizer",
+    "title": "NEON//OSC — Playable Synth",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/032-synth-wave-visualizer.jpg",
+    "html": "templates/fable51/032-synth-wave-visualizer.html",
+    "blurb": "A neon-soaked, fully playable software synthesizer that generates every sound and every pixel in the browser — a glowing keyboard, tactile knob and toggles, waveform selector, and two live canvas visualizers (a gradient oscilloscope and a radial spectrum bloom) rendered in hot pink, lavender and ",
+    "num": "032"
+  },
+  {
+    "id": "fable51-033-double-pendulum-lab",
+    "title": "Double Pendulum Laboratory — Chaos Instrument No. 7",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/033-double-pendulum-lab.jpg",
+    "html": "templates/fable51/033-double-pendulum-lab.html",
+    "blurb": "A charcoal-and-brass instrument panel where a real RK4 double pendulum swings beneath a hatched pivot, its second bob painting a tapering rainbow ribbon, while a ruled laboratory notebook beside it lays out the Lagrangian equations in italic brass — and a copper twin offset by a thousandth of a r",
+    "num": "033"
+  },
+  {
+    "id": "fable51-034-vaporwave-sunset",
+    "title": "ＬＵＮＡＲ ＷＩＮＤ — Vaporwave Sunset",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/034-vaporwave-sunset.jpg",
+    "html": "templates/fable51/034-vaporwave-sunset.html",
+    "blurb": "A glowing vaporwave tableau — a striped gradient sun sinking into a pink haze above an endless cyan-and-pink neon grid that rushes toward the viewer, flanked by swaying palm silhouettes, watched over by a floating marble bust, and captioned by chrome full-width lettering — all controlled from a p",
+    "num": "034"
+  },
+  {
+    "id": "fable51-035-art-deco-invitation",
+    "title": "The Meridian Ball — An Invitation",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/035-art-deco-invitation.jpg",
+    "html": "templates/fable51/035-art-deco-invitation.html",
+    "blurb": "A jet-black, gold-leafed Art Deco invitation card — sunburst rays turning behind a compass medallion, stepped borders, chevron bands and fan corners framing widely tracked serif lettering that shimmers like brushed metal — which pivots in three dimensions to reveal an elegant RSVP reply card, whi",
+    "num": "035"
+  },
+  {
+    "id": "fable51-036-terrazzo-pattern-lab",
+    "title": "Terrazzo Pattern Lab — Composite Stone Studio",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/036-terrazzo-pattern-lab.jpg",
+    "html": "templates/fable51/036-terrazzo-pattern-lab.html",
+    "blurb": "A warm, gallery-like generative tool where a seeded canvas algorithm pours seamless terrazzo tiles from curated chip palettes, exposes tactile sliders and palette cards for tuning density, chip scale, speckle and binder colour, and immediately wraps the resulting texture around CSS-built mug, pho",
+    "num": "036"
+  },
+  {
+    "id": "fable51-037-northern-lights-canvas",
+    "title": "Northern Lights — Lake Inari, 68.9° N",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/037-northern-lights-canvas.jpg",
+    "html": "templates/fable51/037-northern-lights-canvas.html",
+    "blurb": "A meditative full-screen canvas landscape in which layered noise-driven curtains of green and violet light drift over a black pine horizon and are mirrored in a still, faintly rippling lake, with twinkling stars, occasional meteors and slow snowfall, framed by a sparse serif caption and a single ",
+    "num": "037"
+  },
+  {
+    "id": "fable51-038-origami-fold-menu",
+    "title": "Origami Fold Menu — Kami & Fold Paper Studio",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/038-origami-fold-menu.jpg",
+    "html": "templates/fable51/038-origami-fold-menu.html",
+    "blurb": "A restrained paper-studio landing page whose navigation is a sculpted packet of five coloured sheets that swing out on vertical hinges and then drop their content in accordion folds, with two-sided textured paper, angle-driven shading, sequential staggering and full keyboard access, so the menu i",
+    "num": "038"
+  },
+  {
+    "id": "fable51-039-pixel-art-studio",
+    "title": "Pixel Art Studio — Sprite Editor",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/039-pixel-art-studio.jpg",
+    "html": "templates/fable51/039-pixel-art-studio.html",
+    "blurb": "A polished dark-mode sprite editor where a crisp DPR-aware pixel grid, a curated 32-colour palette, six real drawing tools with mirror symmetry, undo/redo and nearest-neighbour PNG export are wrapped in soft glowing panels and pill controls, with live 1×/2× previews and a toggleable CRT-styled he",
+    "num": "039"
+  },
+  {
+    "id": "fable51-040-topographic-contours",
+    "title": "Living Landscape — Animated Topographic Contours, Sheet 040",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/040-topographic-contours.jpg",
+    "html": "templates/fable51/040-topographic-contours.html",
+    "blurb": "A full-screen, ever-shifting topographic map in which a time-evolving noise heightfield is rendered as hillshaded relief and traced by marching-squares contour lines, with thicker labelled index contours, a cursor spotlight that reads elevation, slope and aspect, three cartographic palettes and a",
+    "num": "040"
+  },
+  {
+    "id": "fable51-041-spiral-galaxy-particles",
+    "title": "NGC 7741 — Spiral Galaxy Particle Observatory",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/041-spiral-galaxy-particles.jpg",
+    "html": "templates/fable51/041-spiral-galaxy-particles.html",
+    "blurb": "A full-screen additive-blended particle galaxy with two logarithmic spiral arms, warm core, blue star-forming knots and red outer dust, rotating differentially beneath a restrained observatory HUD whose statistics count up on load. The viewer tilts and spins the disk by dragging, zooms by scrolli",
+    "num": "041"
+  },
+  {
+    "id": "fable51-042-vintage-radio-tuner",
+    "title": "Marconi Meridian 55 — Vintage Radio Tuner",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/042-vintage-radio-tuner.jpg",
+    "html": "templates/fable51/042-vintage-radio-tuner.html",
+    "blurb": "A photoreal-feeling Bakelite radio built from CSS gradients and inline SVG: a glowing amber medium-wave dial with European city names, a draggable red needle and a big rotary tuning knob, a display window that hisses with canvas static between stations and lights a station card with a fictional p",
+    "num": "042"
+  },
+  {
+    "id": "fable51-043-life-garden-automaton",
+    "title": "The Garden Automaton — Conway's Life as a Living Bed",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/043-life-garden-automaton.jpg",
+    "html": "templates/fable51/043-life-garden-automaton.html",
+    "blurb": "A full-viewport Game of Life whose cells are luminous rounded blooms colouring from seedling green through coral and violet to elder gold as they age, leaving fading soil stains when they die, all framed with botanical-journal serif typography, a tempo slider, live generation and population count",
+    "num": "043"
+  },
+  {
+    "id": "fable51-044-honeycomb-hex-nav",
+    "title": "Apiary Studio — Honeycomb Navigation",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/044-honeycomb-hex-nav.jpg",
+    "html": "templates/fable51/044-honeycomb-hex-nav.html",
+    "blurb": "A viewport-filling honeycomb of CSS clip-path hexagons that lift, brighten and tilt toward the cursor with a rippling ease, six golden cells forming a navigation ring that morph into a rounded content card when chosen while the rest of the comb dims, all bathed in deep amber with a slow drifting ",
+    "num": "044"
+  },
+  {
+    "id": "fable51-045-cinematic-title-sequence",
+    "title": "The Long Meridian — Title Sequence",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/045-cinematic-title-sequence.jpg",
+    "html": "templates/fable51/045-cinematic-title-sequence.html",
+    "blurb": "A letterboxed, fully time-driven film title sequence — grain, drifting fog, a growing horizon line, fading cast names, a blurred-to-sharp title with a light sweep and expanding tracking, a passing lens flare, thirty seconds of rolling crew credits and an end card — controlled by a cinematic timel",
+    "num": "045"
+  },
+  {
+    "id": "fable51-046-spectrum-palette-studio",
+    "title": "Spectrum — Palette Studio",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/046-spectrum-palette-studio.jpg",
+    "html": "templates/fable51/046-spectrum-palette-studio.html",
+    "blurb": "A refined color-palette workstation on a translucent, hue-tinted white canvas, where a draggable hue/saturation plane and lightness slider drive five harmony-derived swatches, a WCAG contrast table, a live-themed mini UI card, and a CSS-variables export — every surface of the page breathing gentl",
+    "num": "046"
+  },
+  {
+    "id": "fable51-047-glass-music-player",
+    "title": "Lumen — Glass Music Player",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/047-glass-music-player.jpg",
+    "html": "templates/fable51/047-glass-music-player.html",
+    "blurb": "A mobile-first frosted-glass music player floating over a slowly rotating, heavily blurred album-color disc, where each of eight fictional tracks carries its own gradient identity that washes through the vinyl, equalizer, progress bar and play button whenever the song changes, complete with real-",
+    "num": "047"
+  },
+  {
+    "id": "fable51-048-brutalist-archive-index",
+    "title": "ARCHIVE / 1972–2026",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/048-brutalist-archive-index.jpg",
+    "html": "templates/fable51/048-brutalist-archive-index.html",
+    "blurb": "A stark black-on-white archive index where a monospace table of forty fictional holdings meets rigorous Helvetica headlines, hairline rules, a live clock and a huge sticky masthead; each row hovered inverts to black and conjures a unique procedural artifact — layered CSS gradient patterns seeded ",
+    "num": "048"
+  },
+  {
+    "id": "fable51-049-fireflies-night-meadow",
+    "title": "Night Meadow — Fireflies",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/049-fireflies-night-meadow.jpg",
+    "html": "templates/fable51/049-fireflies-night-meadow.html",
+    "blurb": "An immersive nocturnal meadow where hundreds of procedurally drawn SVG grass blades sway in staggered rhythm beneath a moonlit gradient sky and rolling hills, while dozens of canvas fireflies wander and pulse in soft yellow-green light, scattering from the cursor's breeze, bursting into new swarm",
+    "num": "049"
+  },
+  {
+    "id": "fable51-050-clock-collection",
+    "title": "Twelve Ways to Tell the Time — A Clock Collection",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/050-clock-collection.jpg",
+    "html": "templates/fable51/050-clock-collection.html",
+    "blurb": "A dark, serif-framed gallery of twelve live clocks, each on a card with its own palette and material — Swiss railway enamel, glowing word grid, binary LEDs, daylight arc, orange nixie glass, orbiting rings, split-flap cards, polar dots, plain English prose, a 24-hour day/night dial, an emptying h",
+    "num": "050"
+  },
+  {
+    "id": "fable51-051-mondrian-composer",
+    "title": "Composer — A De Stijl Generator",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/051-mondrian-composer.jpg",
+    "html": "templates/fable51/051-mondrian-composer.html",
+    "blurb": "A quiet, gallery-lit generative painting: a black-gutter grid of off-white canvas planes with a few decisive primaries, framed and hung on a plaster wall under a soft spotlight, with an authentic museum wall plate that rewrites its own title as you recolor the work.\\n\\nTECHNIQUES:\\n- CSS Grid with `",
+    "num": "051"
+  },
+  {
+    "id": "fable51-052-rain-on-window",
+    "title": "Night Window — Rain on Glass",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/052-rain-on-window.jpg",
+    "html": "templates/fable51/052-rain-on-window.html",
+    "blurb": "A cinematic, cozy loop of rain running down a night window: a blurred city of twinkling bokeh behind the pane, physically plausible refractive raindrops that grow, merge, slide and streak through condensation, and a warm lamp reflected faintly in the glass — with the viewer able to wipe the fog b",
+    "num": "052"
+  },
+  {
+    "id": "fable51-053-mandelbrot-explorer",
+    "title": "Mandelbrot Explorer — Progressive Fractal Renderer",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/053-mandelbrot-explorer.jpg",
+    "html": "templates/fable51/053-mandelbrot-explorer.html",
+    "blurb": "A crisp, dark, instrument-like fractal viewer: a multi-threaded, progressively refining Mandelbrot canvas with smooth continuous coloring and four curated palettes, framed by frosted glass panels, monospaced coordinate readouts, and a strip of thumbnail bookmarks leading to the set's most celebra",
+    "num": "053"
+  },
+  {
+    "id": "fable51-054-magnetic-microinteractions",
+    "title": "Small Joys — Ten Microinteractions",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/054-magnetic-microinteractions.jpg",
+    "html": "templates/fable51/054-magnetic-microinteractions.html",
+    "blurb": "A bright, restrained gallery of ten tactile UI moments — magnetic pulls, liquid squashes, drawn checks, particle bursts and morphing progress — each isolated on a card with a short caption, tuned with spring physics so every element feels like it has weight and rubbery life.\\n\\nTECHNIQUES:\\n- Shared",
+    "num": "054"
+  },
+  {
+    "id": "fable51-055-newspaper-front-page",
+    "title": "The Meridian Gazette — Thursday, October 14, 1926",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/055-newspaper-front-page.jpg",
+    "html": "templates/fable51/055-newspaper-front-page.html",
+    "blurb": "A convincingly aged 1926 broadsheet — coffee-ringed, grain-textured and creased — with a blackletter masthead, justified multi-column fictional news of a transatlantic airship, a hatched SVG engraving, weather and stock boxes, quaint classifieds and a distressed red \\",
+    "num": "055"
+  },
+  {
+    "id": "fable51-056-cube-carousel-3d",
+    "title": "Halden & Voss — Six Works in Concrete, Timber and Light",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/056-cube-carousel-3d.jpg",
+    "html": "templates/fable51/056-cube-carousel-3d.html",
+    "blurb": "A monumental, gallery-like 3D carousel where an architecture studio's six projects are printed as bold graphic posters on the faces of a rotating hexagonal prism, standing on a mirrored concrete floor under a drifting amber light. The mood is quiet, heavy and precise — concrete, steel and warm br",
+    "num": "056"
+  },
+  {
+    "id": "fable51-057-lsystem-tree-growth",
+    "title": "Arbor recursiva — A Generative L-System Botanical Plate",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/057-lsystem-tree-growth.jpg",
+    "html": "templates/fable51/057-lsystem-tree-growth.html",
+    "blurb": "A living botanical illustration: a stochastic L-system tree grows branch by branch on aged paper inside an engraved frame, with its Latin name and its own grammar printed as the plate caption. Seasons repaint the canopy from cherry-pink to amber to snow, the wind makes the whole hierarchy sway, a",
+    "num": "057"
+  },
+  {
+    "id": "fable51-058-led-matrix-marquee",
+    "title": "DOTMATRIX-7 — LED Marquee Controller",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/058-led-matrix-marquee.jpg",
+    "html": "templates/fable51/058-led-matrix-marquee.html",
+    "blurb": "A lovingly detailed emulation of a station-platform LED sign: warm amber dots glow behind glass in a brushed-steel bezel with real screws, scrolling whatever the user types in a hand-drawn 5×7 pixel font, while a second display keeps time. The console beneath feels like industrial hardware — segm",
+    "num": "058"
+  },
+  {
+    "id": "fable51-059-coastal-luxury-hotel",
+    "title": "Casa Maré — A Quiet House Above the Atlantic",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/059-coastal-luxury-hotel.jpg",
+    "html": "templates/fable51/059-coastal-luxury-hotel.html",
+    "blurb": "A serene, editorial hotel website where the sea is rendered in code: a gradient sky, a breathing sun glint and three drifting SVG wave bands set the scene, and everything below — abstract room \\",
+    "num": "059"
+  },
+  {
+    "id": "fable51-060-digital-rain-typeface",
+    "title": "RAIN.TYPE — Digital Rain as Typographic Art",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/060-digital-rain-typeface.jpg",
+    "html": "templates/fable51/060-digital-rain-typeface.html",
+    "blurb": "A meditative, elegant take on falling code: columns of invented glyphs and letters pour down in jade, amber, ice or rose, each with a bright glowing head and a long dissolving tail, until the visitor types a phrase and watches the rain gather itself into words — letters snapping into place with a",
+    "num": "060"
+  },
+  {
+    "id": "fable51-061-leather-field-notebook",
+    "title": "Field Notebook — The Saltmarsh Walk",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/061-leather-field-notebook.jpg",
+    "html": "templates/fable51/061-leather-field-notebook.html",
+    "blurb": "A tactile, romantic object page: a well-loved leather notebook that opens in true 3D to reveal ruled cream pages filled with slanting blue handwriting, pressed flowers, a taped-in polaroid and coffee rings, telling the small story of a weekend's walk along a saltmarsh coast, with realistic page t",
+    "num": "061"
+  },
+  {
+    "id": "fable51-062-harmonograph-drawing",
+    "title": "The Harmonograph — A Pendulum Drawing Instrument",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/062-harmonograph-drawing.jpg",
+    "html": "templates/fable51/062-harmonograph-drawing.html",
+    "blurb": "A luminous, meditative instrument page where glowing decaying pendulum curves bloom slowly on a smoked-glass plate set into a mahogany bed, controlled from an engraved brass panel of sliders, ink swatches and pressed-bronze buttons — equal parts Victorian laboratory and generative art tool.\\n\\nTECH",
+    "num": "062"
+  },
+  {
+    "id": "fable51-063-holographic-concert-ticket",
+    "title": "NOVA SYNDICATE — Holographic Admission",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/063-holographic-concert-ticket.jpg",
+    "html": "templates/fable51/063-holographic-concert-ticket.html",
+    "blurb": "A luxurious, oversized holographic admission ticket for a fictional synth-pop act, glowing under aubergine stage haze, that tilts in 3D toward your hand, shimmers with a masked rainbow foil and glare, and can be physically torn along its perforation with a satisfying, jittery, physics-driven flop",
+    "num": "063"
+  },
+  {
+    "id": "fable51-064-desert-dunes-parallax",
+    "title": "Sahel Meridian — Dunes at Golden Hour",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/064-desert-dunes-parallax.jpg",
+    "html": "templates/fable51/064-desert-dunes-parallax.html",
+    "blurb": "A serene, cinematic desert vista built entirely from gradients, SVG curves and canvas particles: six graduated dune silhouettes drift in parallax under a sun that sinks through a sixty-second sunset, the horizon wavers with heat shimmer, sand streams across the foreground on a gusting wind, and a",
+    "num": "064"
+  },
+  {
+    "id": "fable51-065-neural-network-visualizer",
+    "title": "Synapse — A Living Neural Network",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/065-neural-network-visualizer.jpg",
+    "html": "templates/fable51/065-neural-network-visualizer.html",
+    "blurb": "A glowing, data-true visualization of a five-layer neural network learning XOR-like problems in real time: weights thicken and flip between cyan and magenta as backpropagation runs, activation pulses stream across the Bézier synapses on demand, a loss curve draws itself, and a decision-boundary h",
+    "num": "065"
+  },
+  {
+    "id": "fable51-066-typographic-word-clock",
+    "title": "Word Clock — A Typographic Time Poem",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/066-typographic-word-clock.jpg",
+    "html": "templates/fable51/066-typographic-word-clock.html",
+    "blurb": "A meditative, museum-quality word clock: a glowing grid of heavy geometric letters spelling out the time in words, floating over a sky whose colours drift with the actual hour, accompanied by a quietly generated line of poetry about the moment of day, and celebrated each minute with a soft rain o",
+    "num": "066"
+  },
+  {
+    "id": "fable51-067-cosmic-cursor-trail",
+    "title": "Stardust — Cosmic Cursor Trail",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/067-cosmic-cursor-trail.jpg",
+    "html": "templates/fable51/067-cosmic-cursor-trail.html",
+    "blurb": "A black void that remembers every gesture as luminous dust: moving the pointer scatters additive-glow particles that inherit its speed and slowly change colour, a spring-lagged comet chases the hand, holding the button winds a swirling vortex that bursts on release, and when the viewer rests, a g",
+    "num": "067"
+  },
+  {
+    "id": "fable51-068-kaleidoscope-mirror",
+    "title": "Kaleidoscope — A Brass Eyepiece of Living Glass",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/068-kaleidoscope-mirror.jpg",
+    "html": "templates/fable51/068-kaleidoscope-mirror.html",
+    "blurb": "A deep-brown room with a single brass kaleidoscope: inside its glass, jewel-coloured blobs and shards drift and rotate, mirrored six to twelve times into ever-changing mandalas that the viewer turns simply by moving the pointer, while the brass rim glints and the whole pattern slowly wheels on it",
+    "num": "068"
+  },
+  {
+    "id": "fable51-069-periodic-table-elegant",
+    "title": "The Elements — An Elegant Periodic Table",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/069-periodic-table-elegant.jpg",
+    "html": "templates/fable51/069-periodic-table-elegant.html",
+    "blurb": "A museum-label take on the periodic table: 118 quietly coloured tiles in the classic silhouette on dark slate, where hovering any element lifts it and conjures a spinning Bohr atom with the correct number of electrons in a card tucked into the table's natural gap, and where a temperature slider m",
+    "num": "069"
+  },
+  {
+    "id": "fable51-070-ink-drop-diffusion",
+    "title": "Sumi — Ink Drops in Still Water",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/070-ink-drop-diffusion.jpg",
+    "html": "templates/fable51/070-ink-drop-diffusion.html",
+    "blurb": "A still surface of pale water that accepts each touch as a drop of ink: the blot blooms into tendrils driven by curl noise, overlapping colours mix like real pigment, and the whole pool turns imperceptibly so the marks soften and drift; switch to paper and the same ink bleeds into cream fibres wi",
+    "num": "070"
+  },
+  {
+    "id": "fable51-071-atomic-age-retro-futurism",
+    "title": "Stellar Motor Lodge & Observatory — Tomorrow's Hospitality, Today",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/071-atomic-age-retro-futurism.jpg",
+    "html": "templates/fable51/071-atomic-age-retro-futurism.html",
+    "blurb": "A cream-and-charcoal landing page for an imaginary 1957 motel-with-a-telescope, built from googie architectural cues — an angled clip-path roof, a flickering neon vacancy sign, boomerang and starburst ornaments, an orbiting-electron atom, a spinning satellite and a launchable rocket — with italic",
+    "num": "071"
+  },
+  {
+    "id": "fable51-072-wireframe-terrain-flight",
+    "title": "Vector Horizon — Endless Wireframe Terrain Flight",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/072-wireframe-terrain-flight.jpg",
+    "html": "templates/fable51/072-wireframe-terrain-flight.html",
+    "blurb": "A meditative, arcade-tinged flight over a neon wireframe world that never ends: glowing ridgelines pour toward the viewer under a banded synthwave sun, the whole horizon banking as you steer, with fog swallowing the far grid and white speed streaks appearing when you push the throttle, all framed",
+    "num": "072"
+  },
+  {
+    "id": "fable51-073-candle-meditation",
+    "title": "Still Flame — A Candle Breathing Guide",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/073-candle-meditation.jpg",
+    "html": "templates/fable51/073-candle-meditation.html",
+    "blurb": "A hushed, warm digital candle whose layered, randomly flickering flame lights a dark room and gently expands and contracts to lead the viewer through 4-7-8, box or calm breathing, complete with a thin progress ring, whispering serif cues, slowly lengthening wax drips, and a blow-to-extinguish int",
+    "num": "073"
+  },
+  {
+    "id": "fable51-074-transit-map-live",
+    "title": "Vellmar Metro — Live Network Map",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/074-transit-map-live.jpg",
+    "html": "templates/fable51/074-transit-map-live.html",
+    "blurb": "A polished, official-feeling schematic transit diagram for an imaginary city, rendered entirely in inline SVG with six colored 45°-geometry lines, interchange discs and tick stations, along which tiny trains glide and pause at every stop; hovering isolates a line, clicking a station opens a live ",
+    "num": "074"
+  },
+  {
+    "id": "fable51-075-market-data-art",
+    "title": "Aurum — Market Data as Abstract Art",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/075-market-data-art.jpg",
+    "html": "templates/fable51/075-market-data-art.html",
+    "blurb": "A dark, luxurious dashboard-as-artwork in which a volatility-clustered random walk paints thin glowing candlesticks, a breathing mirrored order book, a live-recoloring sector treemap and a gliding ticker tape, while every simulated trade sends a faint mint or rose sonar ring rippling across the o",
+    "num": "075"
+  },
+  {
+    "id": "fable51-076-chladni-resonance",
+    "title": "Chladni Resonance — Sand on a Singing Plate",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/076-chladni-resonance.jpg",
+    "html": "templates/fable51/076-chladni-resonance.html",
+    "blurb": "A dark, instrument-like laboratory page where a brushed-metal plate is dusted with fourteen thousand grains of simulated sand. As the user changes the vibrational modes or lets the frequency sweep, the grains flee the glowing antinodes and settle into ever-changing Chladni figures, while brass di",
+    "num": "076"
+  },
+  {
+    "id": "fable51-077-wooden-toy-blocks",
+    "title": "Wooden Alphabet Blocks — A Tumbling Toy",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/077-wooden-toy-blocks.jpg",
+    "html": "templates/fable51/077-wooden-toy-blocks.html",
+    "blurb": "A bright, warm nursery scene where hand-painted wooden alphabet cubes tumble, stack and topple on a wood desk under morning light. Users toss blocks around, spell words that rain down from above and shake the table to send everything wobbling, with chunky rounded controls that feel like toys them",
+    "num": "077"
+  },
+  {
+    "id": "fable51-078-lighthouse-storm-night",
+    "title": "The Keeper's Light — A Lighthouse in a Night Storm",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/078-lighthouse-storm-night.jpg",
+    "html": "templates/fable51/078-lighthouse-storm-night.html",
+    "blurb": "A moody, cinematic seascape at midnight: rain lashes across the frame at a wind-driven angle, waves heave against black rocks, a sweeping cone of warm light rakes through cloud and rain from a red-and-white lighthouse, and lightning periodically whites out the scene with a thunderous shake. A sma",
+    "num": "078"
+  },
+  {
+    "id": "fable51-079-recipe-editorial-card",
+    "title": "Saffron & Blood Orange Tart — An Editorial Recipe",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/079-recipe-editorial-card.jpg",
+    "html": "templates/fable51/079-recipe-editorial-card.html",
+    "blurb": "A luxurious, print-inspired recipe spread on cream paper where a fully CSS-drawn saffron tart crowned with blood orange wheels anchors an elegant serif layout. Ingredients tick off with a growing orange strike, quantities rescale with pretty fractions, and a cook mode with ring timers turns the e",
+    "num": "079"
+  },
+  {
+    "id": "fable51-080-boids-murmuration",
+    "title": "Murmuration — Starlings at Dusk",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/080-boids-murmuration.jpg",
+    "html": "templates/fable51/080-boids-murmuration.html",
+    "blurb": "A dusk-to-night sky above a silhouetted treeline and telegraph wires where thousands of tiny triangles behave as a single breathing organism, thickening into ink-black cores and thinning to smoke at the edges. The viewer's pointer becomes a hawk that tears holes in the flock, while a hushed glass",
+    "num": "080"
+  },
+  {
+    "id": "fable51-081-gothic-rose-window",
+    "title": "Rosace du Nord — A Gothic Rose Window",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/081-gothic-rose-window.jpg",
+    "html": "templates/fable51/081-gothic-rose-window.html",
+    "blurb": "A luminous, meditative stained-glass rose window whose jewel panes glow as an unseen sun crosses behind them, spilling blurred colour onto a stone floor while dust drifts through the light; every pane is a small story you can discover by hovering.\\n\\nTECHNIQUES:\\n- Inline SVG with <symbol>/<use> rot",
+    "num": "081"
+  },
+  {
+    "id": "fable51-082-prism-light-dispersion",
+    "title": "Dispersion — An Interactive Prism",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/082-prism-light-dispersion.jpg",
+    "html": "templates/fable51/082-prism-light-dispersion.html",
+    "blurb": "A dark, cinematic optics bench where a draggable lamp fires white light through a glowing glass prism that fans it into a physically traced spectrum on a screen, with lens flares, drifting caustics, a mirrored floor, and a hover readout that names each wavelength.\\n\\nTECHNIQUES:\\n- Canvas ray tracin",
+    "num": "082"
+  },
+  {
+    "id": "fable51-083-terminal-portfolio",
+    "title": "nova@portfolio — zsh",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/083-terminal-portfolio.jpg",
+    "html": "templates/fable51/083-terminal-portfolio.html",
+    "blurb": "A polished, glassy macOS-style terminal that doubles as a portfolio — you type commands to reveal a typed ASCII logo, animated skill bars, project cards, contact details, four colour themes and a Matrix easter egg, all inside a single self-contained page with a fake dock and a gradient desktop.\\n\\n",
+    "num": "083"
+  },
+  {
+    "id": "fable51-084-cherry-blossom-drift",
+    "title": "Sakura Drift — petals, river, breeze",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/084-cherry-blossom-drift.jpg",
+    "html": "templates/fable51/084-cherry-blossom-drift.html",
+    "blurb": "A serene layered sakura landscape — indigo branches heavy with gradient blossoms, a pagoda in the mist, a sky warming from morning to gold — where hundreds of fluttering petals respond to your hand, land on a rippling river and drift away while a haiku writes itself in vertical script.\\n\\nTECHNIQUE",
+    "num": "084"
+  },
+  {
+    "id": "fable51-085-tarot-arcana-flip",
+    "title": "The Major Arcana — a three-card spread",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/085-tarot-arcana-flip.jpg",
+    "html": "templates/fable51/085-tarot-arcana-flip.html",
+    "blurb": "A luxurious, candle-lit tarot table where twenty-two hand-drawn gold-line arcana fan out across burgundy velvet, fly into a past-present-future spread, and flip in 3D with a foil shimmer to reveal original, evocative readings — reversed cards included.\\n\\nTECHNIQUES:\\n- Layered CSS velvet: crossed r",
+    "num": "085"
+  },
+  {
+    "id": "fable51-086-reaction-diffusion-skin",
+    "title": "Specimen 086 — Reaction-Diffusion Skin",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/086-reaction-diffusion-skin.jpg",
+    "html": "templates/fable51/086-reaction-diffusion-skin.html",
+    "blurb": "A living specimen slide: a Gray-Scott reaction-diffusion field grows coral, leopard and fingerprint textures in real time inside a glass square set into a charcoal slide with an engraved brass label, surrounded by lab-monospace readouts. Preset cultures, a continuous f/k parameter pad, four stain",
+    "num": "086"
+  },
+  {
+    "id": "fable51-087-mid-century-modern-poster",
+    "title": "Three Journeys — Mid-Century Travel Poster Series",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/087-mid-century-modern-poster.jpg",
+    "html": "templates/fable51/087-mid-century-modern-poster.html",
+    "blurb": "A horizontal snap-scroll gallery of three hand-composed mid-century travel posters — a mustard Lisbon tram under a yolk sun, a vermilion Kyoto torii beneath a cream moon and drifting maples, and geometric Reykjavik mountains under swaying aurora ribbons — each built from flat geometric inline SVG",
+    "num": "087"
+  },
+  {
+    "id": "fable51-088-snow-globe-shake",
+    "title": "Winter, Kept — An Interactive Snow Globe",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/088-snow-globe-shake.jpg",
+    "html": "templates/fable51/088-snow-globe-shake.html",
+    "blurb": "A glass snow globe on a walnut-and-gold music-box base in a dark teal room full of amber bokeh. Inside, a lit cottage, pines and a lamp post wait beneath canvas snow that rests on the ground until you shake the globe — by fast drag, button or device motion — whereupon a turbulent flurry erupts an",
+    "num": "088"
+  },
+  {
+    "id": "fable51-089-mini-synth-keyboard",
+    "title": "MS-2 Duet — Mini Analog-Style Synthesizer",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/089-mini-synth-keyboard.jpg",
+    "html": "templates/fable51/089-mini-synth-keyboard.html",
+    "blurb": "A warm walnut-and-brushed-aluminium desktop synthesizer with screen-printed labels, knurled draggable knobs, rubber buttons and glowing LEDs, offering a two-octave playable keyboard, four oscillator shapes with detune and glide, an ADSR with a live envelope graph, a resonant low-pass with a compu",
+    "num": "089"
+  },
+  {
+    "id": "fable51-090-bioluminescent-deep-sea",
+    "title": "Abyssal — Bioluminescent Deep Sea",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/090-bioluminescent-deep-sea.jpg",
+    "html": "templates/fable51/090-bioluminescent-deep-sea.html",
+    "blurb": "A silent, nearly black ocean trench rendered on canvas: translucent jellyfish built from additive radial gradients pulse upward trailing Verlet-chain tentacles, glowing plankton drift in a slow current and scatter brightly from the cursor, a faint blue light shaft sways from far above, and every ",
+    "num": "090"
+  },
+  {
+    "id": "fable51-091-blueprint-schematic-draw",
+    "title": "Pavilion 07 — Self-Drawing Blueprint",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/091-blueprint-schematic-draw.jpg",
+    "html": "templates/fable51/091-blueprint-schematic-draw.html",
+    "blurb": "A luminous cyanotype drawing sheet where a modernist reading pavilion sketches itself line by line: heavy walls first, then furniture, hatching and dimension arrows, then annotations that type themselves in. Three sheets (plan, elevations, section) can be switched with a full redraw, rooms respon",
+    "num": "091"
+  },
+  {
+    "id": "fable51-092-gradient-type-hero",
+    "title": "Grain & Ligature — Type Foundry",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/092-gradient-type-hero.jpg",
+    "html": "templates/fable51/092-gradient-type-hero.html",
+    "blurb": "A dark, sophisticated type-foundry hero where one enormous word glows with a peach-to-ice gradient that shifts with the cursor like light moving across a printed poster. The five letters drift softly, respond to hover with scale, tilt and a glyph tooltip, and the rest of the page reads like a pri",
+    "num": "092"
+  },
+  {
+    "id": "fable51-093-pomodoro-zen-timer",
+    "title": "Stillwater — Focus Timer",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/093-pomodoro-zen-timer.jpg",
+    "html": "templates/fable51/093-pomodoro-zen-timer.html",
+    "blurb": "A meditative Pomodoro timer whose whole colour temperature drifts as the session elapses, centred on a gradient progress ring with an orbiting gleam and ultra-thin tabular numerals. Focus, short-break and long-break modes are editable; the play/pause icon morphs; breaks breathe a soft halo; compl",
+    "num": "093"
+  },
+  {
+    "id": "fable51-094-pop-art-halftone",
+    "title": "DOT BOMB — Pop-Art Halftone Studio",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/094-pop-art-halftone.jpg",
+    "html": "templates/fable51/094-pop-art-halftone.html",
+    "blurb": "A loud, joyful halftone laboratory in the spirit of Lichtenstein and Warhol. A procedurally drawn portrait, shape composition or typed word is split into ink channels and re-screened as rotated dot lattices whose dot size carries tone, wrapped in heavy Sobel-derived comic outlines and topped with",
+    "num": "094"
+  },
+  {
+    "id": "fable51-095-string-art-loom",
+    "title": "Tension — String Art Loom",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/095-string-art-loom.jpg",
+    "html": "templates/fable51/095-string-art-loom.html",
+    "blurb": "A meditative generative loom that recreates a portrait, orb or ring pattern out of thousands of straight threads stretched between nails on a hand-painted wooden board. The greedy weaver works visibly, thread by thread, with a live counter; visitors can change frame shape, nail count, thread colo",
+    "num": "095"
+  },
+  {
+    "id": "fable51-096-thermal-vision-heatmap",
+    "title": "THERMA-1 — Thermal Vision Heatmap",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/096-thermal-vision-heatmap.jpg",
+    "html": "templates/fable51/096-thermal-vision-heatmap.html",
+    "blurb": "A retro-industrial thermal-imager simulation: a rounded dark bezel frames a 16:9 sensor feed where the visitor's cursor warms a diffusing heat grid rendered through an iron false-colour palette, while ghostly warm figures pace behind the \\",
+    "num": "096"
+  },
+  {
+    "id": "fable51-097-planetarium-star-chart",
+    "title": "Planetarium — An Interactive Star Chart",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/097-planetarium-star-chart.jpg",
+    "html": "templates/fable51/097-planetarium-star-chart.html",
+    "blurb": "A midnight-blue planetarium dome ringed in engraved brass, where nearly a hundred real stars and ten constellations wheel slowly with sidereal time over a soft Milky Way and dashed ecliptic; visitors scrub the hour, date and latitude, toggle figures and labels, and hover any bright star to read i",
+    "num": "097"
+  },
+  {
+    "id": "fable51-098-memphis-design-party",
+    "title": "TOTALLY SATURDAY — A Memphis Design Party",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/098-memphis-design-party.jpg",
+    "html": "templates/fable51/098-memphis-design-party.html",
+    "blurb": "A Memphis Group party poster brought to life: sixteen spring-physics geometric shapes in pink, teal, yellow, lavender and black bounce and rearrange on hover and click over a terrazzo-speckled cream ground, beneath a chunky offset-shadowed \\",
+    "num": "098"
+  },
+  {
+    "id": "fable51-099-water-ripple-reflection",
+    "title": "Still Water — Moonlit Ripple Reflection",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/099-water-ripple-reflection.jpg",
+    "html": "templates/fable51/099-water-ripple-reflection.html",
+    "blurb": "A serene interactive nocturne: a silver moon, star field, ridge and treeline are mirrored in a lake whose surface is a real two-buffer ripple simulation, so every click or drag sends rings that bend the reflection and set the moon's light path shimmering, while amber lanterns drift on the far sho",
+    "num": "099"
+  },
+  {
+    "id": "fable51-100-organic-wave-lab",
+    "title": "Organic Wave Lab — Compose Layered Waveforms",
+    "type": "fable51",
+    "thumb": "templates/fable51/shots/100-organic-wave-lab.jpg",
+    "html": "templates/fable51/100-organic-wave-lab.html",
+    "blurb": "An expansive, gallery-quality wave composer: up to six gradient-filled organic waveforms flow across the entire viewport under screen, multiply or additive blending, styled by five presets from warm dunes to aurora and nebula; a frosted glass panel with reorderable layer chips and thin small-caps",
+    "num": "100"
+  }
+]</script>
+<script>
+(function() {
+  const dataEl = document.getElementById('data');
+  const grid = document.getElementById('grid');
+  const empty = document.getElementById('empty');
+  const countEl = document.getElementById('count-val');
+  const search = document.getElementById('q');
+  const buttons = document.querySelectorAll('.filter-btn');
+
+  const data = JSON.parse(dataEl.textContent);
+
+  let filterCol = 'all';
+  let q = '';
+
+  function render() {
+    const term = q.toLowerCase();
+    const filtered = data.filter(item => {
+      const colOk = filterCol === 'all' || item.type === filterCol;
+      const text = (item.title + ' ' + item.num + ' ' + item.blurb).toLowerCase();
+      return colOk && (term === '' || text.includes(term));
+    });
+    grid.innerHTML = '';
+    countEl.textContent = String(filtered.length);
+    if (filtered.length === 0) { empty.style.display = 'block'; grid.style.display = 'none'; return; }
+    empty.style.display = 'none'; grid.style.display = 'grid';
+    for (const item of filtered) {
+      const colClass = item.type === 'gallery' ? 'gallery' : 'fable51';
+      const badge = item.type === 'gallery' ? 'Gallery site' : item.num + ' · Study';
+      const article = document.createElement('article');
+      article.className = 'card';
+      article.setAttribute('aria-label', item.title);
+      article.innerHTML =
+        '<div class="thumb">' +
+        '<span class="type-tag">' + colClass + '</span>' +
+        '<img src="' + item.thumb + '" alt="' + item.title.replace(/"/g, '&quot;') + ' screenshot" loading="lazy" decoding="async">' +
+        '</div>' +
+        '<div class="card-top">' +
+        '<span class="badge">' + badge + '</span>' +
+        '<h3 class="title"><a href="' + item.html + '" target="_blank" rel="noopener">' + item.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</a></h3>' +
+        '<p class="desc">' + item.blurb.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;') + '</p>' +
+        '<a class="btn btn-open" href="' + item.html + '" target="_blank" rel="noopener" aria-label="Open ' + item.title.replace(/"/g, '&quot;') + '">Open template</a>' +
+        '</div>';
+      grid.appendChild(article);
+    }
+  }
+
+  search.addEventListener('input', function() { q = this.value; render(); });
+  for (const btn of buttons) {
+    btn.addEventListener('click', function() {
+      for (const b of buttons) b.classList.remove('active');
+      btn.classList.add('active');
+      filterCol = btn.getAttribute('data-col');
+      render();
+    });
+  }
+  render();
+})();
+</script>
+</body>
+</html>
